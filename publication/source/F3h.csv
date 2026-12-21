@@ -1,0 +1,16 @@
+label,group,subject,kind,value,unit,source,n
+Initial,Acc,,estimate,0.2826294392924894,ρ,@tcn-seeds,10
+Early,Acc,,estimate,0.5879466552273347,ρ,@tcn-seeds,10
+Final,Acc,,estimate,0.8505740143234659,ρ,@tcn-seeds,10
+Initial,Upd,,estimate,0.20535736855438108,ρ,@tcn-seeds,10
+Early,Upd,,estimate,0.465239709936052,ρ,@tcn-seeds,10
+Final,Upd,,estimate,0.8199129672043244,ρ,@tcn-seeds,10
+Initial,Mem,,estimate,0.0989921352263858,ρ,@tcn-seeds,10
+Early,Mem,,estimate,0.5643029604320304,ρ,@tcn-seeds,10
+Final,Mem,,estimate,0.3877342020769146,ρ,@tcn-seeds,10
+Initial,Disc,,estimate,0.4326041512185447,ρ,@tcn-seeds,10
+Early,Disc,,estimate,0.6384717038797727,ρ,@tcn-seeds,10
+Final,Disc,,estimate,0.5603487688451214,ρ,@tcn-seeds,10
+Initial,Act,,estimate,0.2715937025699152,ρ,@tcn-seeds,10
+Early,Act,,estimate,0.4361922748226112,ρ,@tcn-seeds,10
+Final,Act,,estimate,0.01438129730627225,ρ,@tcn-seeds,10

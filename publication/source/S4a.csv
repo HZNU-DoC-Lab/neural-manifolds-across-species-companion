@@ -1,0 +1,5 @@
+label,group,subject,kind,value,unit,source,n,lo,hi,before,after
+GRU mem,,,estimate,-33.4375,pp,@cut-summary,20,-38.28125,-28.90625,85.46875,52.03124999999999
+GRU acc,,,estimate,-40.78125,pp,@cut-summary,20,-44.84375,-36.71875,100.0,59.21875
+RNN mem,,,estimate,-10.0,pp,@cut-summary,20,-19.6875,0.9375,65.15625,55.15624999999999
+RNN acc,,,estimate,-23.75,pp,@cut-summary,20,-30.9375,-16.875,98.125,74.375

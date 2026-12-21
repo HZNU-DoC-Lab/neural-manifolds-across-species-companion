@@ -1,0 +1,6 @@
+comparison_id,action,system,contrast,primary_complete
+S2_discrimination,discrimination,Mouse  /  AI,"Conditional distance, 1 mouse",False
+S2_action_selection,action_selection,Mouse  /  AI,"Other-mouse control, 12 mice",False
+S2_accumulation,accumulation,Rat  /  AI,"Evidence profile, 1 rat",False
+S2_maintenance,maintenance,Mouse  /  delay,"Delay readout, 24 mice",False
+S2_updating,updating,Mouse  /  AI,"Rule geometry, 3 mice",False

@@ -1,0 +1,26 @@
+{
+  "comparisons": {
+    "development": 15,
+    "descriptive": 3
+  },
+  "anaesthesia_minus_awake_Hz": {
+    "pre": -4.174641462009221,
+    "post": -4.303954095180991,
+    "net": -0.12931263317177
+  },
+  "action_minus_control": -0.32400169832403836,
+  "equal_accuracy": [
+    477,
+    745
+  ],
+  "figure15_contrasts": 12,
+  "v11": {
+    "tcn_seeds": 50,
+    "tcn_tests": 20,
+    "action_contrasts": 13,
+    "balanced_calibration": 4,
+    "balanced_evaluation": 3,
+    "rescue_estimates": 72,
+    "operating_contrasts": 9
+  }
+}

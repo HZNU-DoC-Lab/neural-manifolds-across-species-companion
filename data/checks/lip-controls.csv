@@ -1,0 +1,3 @@
+animal,task,same,mean_other,external_other,shuffled,difference,scope
+Jones,accumulation,0.3012975467970203,0.2865182371474933,0.3965937424593146,-0.0130998933390008,-0.0952961956622942,"one individual per source, no within species inference"
+H,accumulation,0.4018470513761418,0.314270287213502,0.1502755913214831,-0.0174716109293974,0.2515714600546587,"one individual per source, no within species inference"

@@ -1,0 +1,271 @@
+path,bytes,sha256,role,origin,rights
+.gitattributes,45,ced447a891638bf2cc804146c15fd5b0d6f511be94c9d2369e4be0e6d8abf09e,metadata,NMAS companion,See docs/data-availability.md
+.gitignore,116,264efb828c40254ee70cc89bf5bb99a0bcfc79eab12f577f49911dbefdc2cba3,metadata,NMAS companion,See docs/data-availability.md
+analysis.py,12604,38321a9e7eb37c142b397890150ac97de12f459790f7de3a4cee053d5f7c359c,software,NMAS scientific implementation,MIT
+CITATION.cff,410,2737fb6fd077fb3f163c97f8f18071ff5b51ac34048e8c9719a3496294143d3d,documentation,NMAS companion,See docs/data-availability.md
+data/checks/action-original.csv,1300,ed6776d271cf5f203ee63e9fbe99c480ba29e5e21dec3c67fc559af3c64ae45b,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/action-pairs.csv,30459,19d6f03aa889391b920615899f64881cedc4f5108adb12bb97927a6976fbe71e,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/architecture.csv,44765,20cf61a190e5a9f0d975a427a37495e8850fe564a03ec0b3b95f6419a6f928e6,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/calibration.csv,2873,619c62d1de18b867c020b4aebbc3924499f9c08434d524b1b1763d8ca1ef56c0,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/comparability.csv,80326,9a643534bc530ba3299cd88676cd96e3a15fb37358af2a598d4b23140c229cff,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/cut-summary.csv,10744,d9126aa0b0fd9290b3387a94b4c74e498c24eea41e64c47950c199eccd5c220a,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/effects.csv,36742,723cf49c97624ff5bee32f1da6c528698b1a5e8b77259129b233ee953fbb9b94,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/equal-performance.csv,50559,4184fd64f4a96a65cb007c642e571774c1eb3a6a27d8ebe71359899663efb6c2,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/interaction.csv,10984,5adc338bed09daa96017a7eebf2c9a07beb68a963e03e1ff2ab3fb6cd0ce9950,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/lip-controls.csv,409,4d9d371313ace9a92f6d7ff12758712f1ace15c33d1ea78e97ddbd703aabfbd1,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/matched-actions.csv,3367,4ff90b7200f2c9715d11160d5a16f1ebc23d92285b070a787f9f9b561a75e211,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/operating-effects.csv,2174,8df3ab21de0e78dd15b34618c6af9fb3f06dd6d4c383edae521a9d365700dc30,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/operating-seeds.csv,1312,7cc76f1bfb8245d298ea4c7bc96a11718949ddaa422ad1b60aeebc663b58a6e7,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/paired.csv,327994,d6025f202cb878bfc91bc64fbd112a205cbe6f0ce3ae81a9962b4c383fcfda05,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/propagation.csv,16907,50b9bb10941b5ce1d2cfd672800ac227d4d47c04e579ff58715d439cbdcff5eb,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/rate-control.csv,31384,f44dc0262ca7b5f59b8370035e6c0c9141bab63dc40b492c9127d7905a70ded5,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/rate-effects.csv,20599,6a94c6a137e84e19af90267392af20f76911438cbd7443d26c108cf903b1681e,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/rescue-check.csv,67968,5da817d35f5ebc19e0e590683b0fcdd3e65fe0b12481862f4d82bd71ede6810d,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/rescue-effects.csv,9390,a05053a18d702d69a3dbe2b5c742a00a132d41b162a9217269fdc8c118acd771,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/checks/tcn-seeds.csv,15207,ea35b061c7ce05af54765f898fab148e4bf21b3d1fa3ed742f107e0354a26a3f,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/comparisons.csv,4513,140f4bd69a292232c11660f15985fbb23cc2c12232a2bb7039a9af9771474d85,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F1.csv,3513,b02583d73fbf2f0168843cb0d32b5b6e4ea591ab69378dc6d08fb31a48d19715,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F10.csv,4828,b2b96e8dbea170e95e7a217d6957d3f6c56599dcfe2c4316806fe08e9b9fa434,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F11.csv,435,bf0d551346d4db4e2d9e730667878c463efb021906b37f9e2fb24b08a4ad38dc,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F12.csv,49052,7fbe282469fb71bf93846a1ebdcc8b14d2efc1ac8dade4c240f3efd58a3162c6,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F13.csv,147842,a0bb01ba2cb6241d50173be68b290e159fe99ef9372458ac3a2738e7a1df2d97,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F14.csv,7950,cdef01222a5d9be6b7575891c662c5c031ed4b5260bdfa75501f1071dcb2876c,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F15.csv,3196,f01f067cdbe094d8e816bcbed617bbc11f592c2062f08e94041a7bb369269e0f,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F16.csv,350,a276d537f8ae1aefa7ba756fb6180ce2921e44785cce0b071387f10ef5415163,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F17.csv,1093,3f4ea22260a5d664652b3c58eb00510c02ae6394169bbf8366c36fb60c791e39,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F18.csv,2608,8d7809872ef261cc4ccb3c71016d4d6ede1d79189d14aa367b000eda8a3f1c37,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F19.csv,58055,e34a1e082e2ca58036744be74926d1359be74f0724b08eec0c06c7b5cb0fea09,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F2.csv,2385,b032809882d00a88eb590e690f3785c2c13a0bb057fd1658c79f7e6e8df69ef8,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F20.csv,35952,fad904bfc5083994d5f88052ca7185e7f8b679f7d54012bead36252dca21b53c,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F21.csv,4524,6adb883f3537e197d866bc880edfc993948cc1013ac40d5f8dfa59b738e5e19e,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F3.csv,4048,bdd3f9be5a0c02a49f1dc399fbbb8f1e2317e847d4328a17522269887b76de73,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F4.csv,2789,4f46c0252e2bb5378aff5ce50c3559a9587707c0ea6aac2a674be11193c11cc6,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F5.csv,1602,ede503e6f795bd1977bddacf09250b1bb9d3b3441b413c30a0d96d253116b235,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F6.csv,630,c019116f6546bd9d434cafb2af839b723b98470b9efee2bc3783a90ab428503a,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F7.csv,1665,3c38dbc8d6e9928a9988a17dd15b2c71916c02c74fd343cb207485dd019109a9,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F8.csv,2601,ed7c863699895c2ca138d783da37ea56392fe050a1903ba5687cebe4527ea309,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+data/figures/F9.csv,2364,28d2f6cafa99c4796d3c52f98652c4ab13788f14793de898949fc90c336524f1,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+docs/analysis-notes.md,5553,34311638d628e9013b009998344adcb7aff79e49b5abb6a3e7ee15d673357458,documentation,NMAS companion,See docs/data-availability.md
+docs/data-availability.md,3741,5a783a430bd17ebeb0a689bbde6b127ec08844e9762aa2c704bf8b70a021bf21,documentation,NMAS companion,See docs/data-availability.md
+docs/methods.md,6693,f9e1fe6c8fa8e1a6be1f4028f3b25c304f00996ebff99cfc2d7d5d3ced7cbe07,documentation,NMAS companion,See docs/data-availability.md
+docs/reproduction.md,5630,9a46e3ddb4bc133feab89feebd1eac54555f2f942f7546e198b28079975b1138,documentation,NMAS companion,See docs/data-availability.md
+docs/results-map.md,11044,770e1671fa6da77a9bf5b3f8ddc9948a03cd69b84f0c1845d5791cf7efd0114d,documentation,NMAS companion,See docs/data-availability.md
+DOWNLOADS.md,1103,7b524328535c0d0c1bfb0bd2440eb8e6a01c922a0474c2275c2d4e09cef6e66b,documentation,NMAS companion,See docs/data-availability.md
+figures/analysis/F1.png,216446,87c4420da77e8384776fc17f8688cce374bd2988ff49c52e7206fd84bb77526e,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F1.svg,31315,f94732fc8fba1c15acbd7a64d771553af0c3388b069aefe04b7e9e929c63df89,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F10.png,84173,a887600038ec8b407c3e585390cbc3e6009d60544b93162f3e1eb6d44e7483e2,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F10.svg,27900,10b823fb6b5c4443e5fa0b4527c3a2d461c2d722d4dc0cb8480c3cd4b01b689f,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F11.png,63956,443287b123fed7ae47b1f295a636053a329a233f5a7778e40c9aa97f0b67850c,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F11.svg,8394,4a4df6ac7eeb2a759b57baaa93d36ef177b3d0e7c44ae5e8db78c33d36038840,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F12.png,154103,5add1ab3d9a4bdeee8ce7056b5330e11c656820667490eff7a3ad51bb92b1e2b,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F12.svg,113844,2aca7f61d6715b1133e90cd91a3481b2ebe03e37cdd4abec7fc96e6bfc31226b,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F13.png,143162,0ac0836ef5a3f7e066dc446174d03738199ef6bc5931b454fd6f2009ec8a7c87,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F13.svg,35872,e28021bd9a078f66d9ff16187d508aa299e2fe0dae1b625876e3d4a9cc61be91,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F14.png,142581,040b1a9f4869188f488941d61ba9a47b25cedcf816449a555f738169adc050a3,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F14.svg,33182,5d82b0d91cdf53ed6a86b76f7cb6d64c9dc1743ee96bb8106dddb8b4611ebb61,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F15.png,50525,1b43ec19239b0ecb4d3aee0888721b6a93b202b4b580caaa05a9cc3caf1af9d5,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F15.svg,27673,d32baa1b3f3c98ee80b68359a8a846c2368828966cc651fd7463a85adcf3df07,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F16.png,69693,c5214346e4fbd31a3ce9c4f2cb41907e577298834e357693eaa1f52ca1272bcc,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F16.svg,14328,1afebe3779e0dde91b4cb40074262b01ace7fd3f86fb02df64471a39c9e48950,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F17.png,45961,cd2552ba5509e0cea64dae864616d0daae5c1f9f0e0ca34819337a8cc6832b4f,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F17.svg,16245,87584be91d4cc1421d1544584d241101e70b19eddfd7057be583da757047a28b,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F18.png,65274,f925927f988c369c7a25be8330d9a2e046e21909b5f957fa23b5bd8938581283,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F18.svg,26372,d13dce167093fe151a4df12c73903abccdd54c4d54717c542db95b7e8c77891b,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F19.png,431036,846c5597193b5e2067a40d5cbe974f881124dfe93ce5dc7373eff8d9958ace1a,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F19.svg,60295,6c5682790da22b7ab7306e72e2987aa4d7921c4dbbb333054fd4aafbe3e1e51f,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F2.png,215012,df9758cccb1defa5d4f105733bdd6b9df2dfb432ae13f1b49c30428d16177ec2,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F2.svg,29093,5a57e9adbf3cb8787ec6cfe80e61efb2bb7e79a740f5a3abfef226c486515556,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F20.png,86848,32aaafb2af542b083bad8a2765059c6682f1e5296ccbee6e55d91fbdeec1647a,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F20.svg,45031,a82ee41ed8864286a9cb92c8f91d0ddb3d974705df2f0c6ef113f6aae19e60e6,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F21.png,70284,1f0376515f3d1364aa20b340d7e3f34220bc5e989a8bec2e210cde172266bfdd,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F21.svg,39805,a88ef69dcb86dbfe8f8472a85e8d96eaf6219696c290f0b4fffa427bbac2be32,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F3.png,50105,7f4895159b0ca43e6541edefe1272f1c099ce7228db351c39c3fd6956555e23d,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F3.svg,33498,9cd7d1749a874b7809b388161267d302293c0a02606171c5e7d52bd855080f00,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F4.png,42258,a7153bc181b426e81102e8462a4538dc7831316ab226a710fffaa3be4c8b6498,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F4.svg,22139,a3120728edd8f3cbeb19365c4e7afcc21a3cd83f83d2fd945ca51750360b5a9a,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F5.png,41965,4e755ce717280b1e6ecf932e63d77126e8083df21a874b092059a50dc9e808b7,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F5.svg,21045,9b108a9dca274831e42ada0b3ffb52e93f417306b7ba0e1ebc59561737f96d9a,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F6.png,50658,e8e31b81c2bb637ad3fbc6d85da4f8fa0177a8e150ecbb4c30db9e79db39371b,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F6.svg,16990,de50023dbf24001978993c7d6474aaeadd2dcd8dd9dd9e06037a937d22b201d4,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F7.png,129293,b2d5f2abb7e5898c71a6277bc53727a0367bb1247988e7d2cb1a1bdb7a7b7808,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F7.svg,25744,8456c09ca7fef6f8ae762557b7018f225e33cdc49a34ac7d85e170ccef78cdac,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F8.png,68021,c79bd93e02206b1f4b8920fcb64c83cfd54ce1491e0cf0b474e1aa1cb73985c8,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F8.svg,22474,e0e7d45dd6e4f2185d60197a63aa9037d1340781fbc82ad7a76061d17835d4c2,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F9.png,117124,a5bf3317ca8c27c05c7efad54d38e7282538645a5400f12a6e6efc24986b75bc,analysis graphic,plots.py,See docs/data-availability.md
+figures/analysis/F9.svg,31466,6c0367d27fc923d4735eb65dd2fe2e08cec984eb484e58a7b703f8ebb391fa20,analysis graphic,plots.py,See docs/data-availability.md
+LICENSE,1115,8c865906dc3ed3cb198f97bb69d0efbdee9806a2a6bcbe0326369795dd0e2270,documentation,NMAS companion,See docs/data-availability.md
+manifest.json,16614,ea2e7db386bd12ff2062f7f6f13fb7fb047572663d12961ef0c7d02d76e407b0,metadata,NMAS companion,See docs/data-availability.md
+neural_manifolds/__init__.py,75,936a1e29497b8496280bc9d86f970066ad9db53fbc9bf272a99e67de714261e8,software,NMAS scientific implementation,MIT
+neural_manifolds/calibration.py,26074,a5153287c2cb4eb934eb5c3cbbd8dd69e8c93c7359a85a10a0085ab39e732873,software,NMAS scientific implementation,MIT
+neural_manifolds/coordination.py,11015,3f52244c8abe45d5f6774b00732d14e2d7bf693477bcde173a56505b3f61edd4,software,NMAS scientific implementation,MIT
+neural_manifolds/core.py,1793,3f78d2b403ebfb92af9d8f79c249936a133c4cde86ab49e29df5b1ea561a21d7,software,NMAS scientific implementation,MIT
+neural_manifolds/geometry.py,22846,bf755128a43e1688cca6444b1e850e01c1f649053c3c7e19bde37f3cf4759e7c,software,NMAS scientific implementation,MIT
+neural_manifolds/interventions.py,6491,54f535282bf412d630ea2cb37763e33362bd203d291974455cb9cba4db3ff563,software,NMAS scientific implementation,MIT
+neural_manifolds/models.py,10981,f1612b4a9df917b79f65ef72f7b330d46edc715b01216a43b045149bc0a656c5,software,NMAS scientific implementation,MIT
+neural_manifolds/records.py,10422,5e7ab7c5ec7fc56ce65adfb87764774ceb0470538fed816cf75a2d88f3bf5644,software,NMAS scientific implementation,MIT
+neural_manifolds/rescue.py,3338,cf83a8a50f187e6f8556cb7bdeb3545b29dd1b4ba0be032a87457f6e84627a67,software,NMAS scientific implementation,MIT
+neural_manifolds/statistics.py,12802,2505c28098ad70aa36527cd2ee2b26760db0852f1381ac8cbc88b77269febce7,software,NMAS scientific implementation,MIT
+neural_manifolds/tasks.py,22604,fbf959bd7a63db589eb928b15b8cb282ade30dae96ec05c2893dbc024308fb25,software,NMAS scientific implementation,MIT
+neural_manifolds/tcn.py,1073,a3c747cb8e75493fe31cb0f8ecfebfa10e0efd54344db0334dd24c1062dddeb5,software,NMAS scientific implementation,MIT
+neural_manifolds/training.py,35938,5efbb2c0d783415a8c19531aef98e5a6e958d45103b40df7f41eed1dccf7f6ad,software,NMAS scientific implementation,MIT
+plots.py,11062,37e2ced5e8ad3f9839f53b647b5f523e9d0d778e69085c4f2488d38a06afc655,software,NMAS scientific implementation,MIT
+publication/cohorts.csv,1718,d6286b301c3373daff920c61133c8af9d6b3e1dae3be8e137cf168dfac2a427c,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/draw.py,12844,341a95321ff61051da58d1214e74f763c6ace57456c546aec029d94cb2c5f4d3,software,NMAS scientific implementation,MIT
+publication/figures/F1.pdf,38561,8ce41472f2f20f6369626e4d9262c8ab36c1c19f37c2f271944d77bbb2316801,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F1.png,309300,42a5d281a0fbbaa383e457267f87f296e6af785ff409609a708cc0f95b489fe9,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F1.svg,65478,6dceeb26506d8f87240befcda67e06f88c622609d9b2cf79261760b8d87d1fae,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F2.pdf,33063,0ca20991b37e0ae218c929ee883c7b004e15456f2c15d3aeb3648fd39bde3bf2,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F2.png,239309,24fb9f5b1329c2d550992e74d265a55329dd61af4d1eae975bd9fd9de09d8365,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F2.svg,120373,34ba09ebe54561d944f8e4234e415a1dc008536eb206f5935d997805416a895d,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F3.pdf,60058,fa5b8f1672c9e2c360be2ac4a5ec23e301cc50f8d592e8f6a7c169328b004c81,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F3.png,395459,45944a1a38b81cc57eeff524ca6ad648028c0a6363cb9ebbd8bbfd01be991274,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F3.svg,121802,4a9f45df4d4f11b5d47e063daa89f634a50d1b59d290e7ba9bcfe3937cfe0212,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F4.pdf,74867,a2259eeb48d0ff7b26607ec689ef31c0bb16553f051ef0c2d994f117f99f536e,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F4.png,448322,b17132362843f69a99f464135d10490a788fa1525a1e57ed81a5b31f9fd566c4,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/F4.svg,147736,45fc8b2d5d9a86d050fba68735d27cb35d4d92ab36458d8aa1842b85f742f5da,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S1.pdf,29999,78a2c51099b373aa75ae9930fa6a73d73528cf62a2ef1ed33f6184bdc1b77c15,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S1.png,230081,4bc3f395da28f1ad0d1826524a94b1c89612bdec436524fedb9e98d9bde3701c,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S1.svg,60341,2d40acbc55274394552b8a5a076dc4d0b1fbb1c615def97f4ec0c024f154a065,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S2.pdf,25880,08d20fa99b0c14bb6a767589e3345c966bd9ed428554f49a035e1a6916f467d9,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S2.png,151463,1d18d8e50d7092a8a21ce5a9fe549d366c6744313b169b055455479468a41293,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S2.svg,28998,e5c9f10aef1fe3ca190319e604bd2a8139e2a65753e09c1bcdf5ca502b4cbdc2,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S3.pdf,48851,9f18d574f6d8ca5d8aba8685da4db40e9693cb2ce9dbbe3f7e3cb73c420fd99e,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S3.png,350669,81c672710472a1c9381a641bdf9788f90e0960e165101d08763b5baf6b7ed25a,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S3.svg,83313,e094fcc9e7479d092288325a3af21f3efecc4efab7b17c57b56659aac08e8f30,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S4.pdf,29850,4bd01821b714479667489392bcb0031962863948cc5c3de2e3c9b28b5b3ce7b1,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S4.png,170922,c4299f373fe7fa857fcc377be86d49b9d6863a920b25a760977f9f3bfe335263,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S4.svg,54249,d29bfcfd459b6928e3a6f6f2d53b53700ae2dc232cc58694f999128c3e643d5d,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S5.pdf,25208,9d86f7c31c47150fa6d1289fe0258bea8c4dca6fbb03fd5b4a30e70798eef483,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S5.png,119917,120b03a324daa54a82ef8fe97be7d57104b34f9d9b68bf5ca1ed40cb5914735b,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S5.svg,35074,b7fdd9729ca9dc57c1e432ca0489944de679ecc9ebacae766c84c701997d567a,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S6.pdf,27159,9c65e0e5daf2f92f0a67a56a85e118d549f7981f3f196fb93ba0f0361a43172f,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S6.png,169811,049cb945b573da3f8f1ed6db72adbd20063fb647409a07296e97a211b1b4b7f4,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/figures/S6.svg,40616,8a0c0dc035d60713231d48fd8375602b251f18642212ae42f7a74acda84109a7,paper graphic,publication/draw.py,See docs/data-availability.md
+publication/frozen/action.csv,1015463,66f06f6604057181ea525d5fc5381963b710b9d8a65329b5bfd24e6470580813,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/action_stats.csv,14457,6cf02b95a45d688b484fc62ed75187f70c74805c13bc1dd6266b3cb4dc0efb55,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/confusion.csv,513,830424ca1047f32e26d475f0d329509de055de308e23d2ca21e3f5aa4dd59964,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/delay.csv,428,cddc822593cbcf9c26d38f30441677cea87845ee83cbf8b16c7f1bcc6d43e6b1,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/disc.csv,1244,0d721465725f9174319fc89cf17f9a4c53f89d5e7040319c2e334adff0895385,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/gao.csv,7355,33207231b3af5d40faa49a4c01f173454d0e555016d58aa0f16f118f0913a65a,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/HMC_effects.csv,904,984f0de68b270cd8710bf08149b15628ccd501b4c9e0e836c8201bd006547d34,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/language.csv,338,e2ef4ee05b887b2272912e637f48453288beb9d91b7d93f135963b6b4cf75a10,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/MSSV-full_effects.csv,895,385887564754e2c685380ae1f39d555583534befcf52844343a557a665097ef3,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/original_interaction.csv,1523,4faaa3d15f6c2637c2cb876d1f07909019db22e86d7e23ca97090419df15710d,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/primate.csv,192,201d15e3e29f6cf060a4a4ae8f6618ab75e3a7da7257b3180c939c920f47d592,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/rate_support.csv,6948,3d963385125e0ee88c8ac84bab21bcc8ced10f3d42ed58c131e752693e7a910c,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/readout.csv,5181,954b1000f25efbd8e40a991f7ac1962611bb138200dfad681992f06df2f533f2,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/reference.csv,5865,8c25fb455da2a0135520fd146ac2c0a6ed3711887b8dcda1bad00248e6d8c300,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/reference_seeds.csv,162944,9c98a548f70bac7cd9c84e26371331eb2c4f50b4da5a5a20547d66c3f8eb0965,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/rescue.csv,91347,95321a73937d88c386d1a321688a746817570c8df31e40fe62d6906f3b77dae5,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/rule.csv,629,399de999fa92ba171e6d47dcb2052f7d56e89383e2741e1b90638c5013cd5728,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/state.csv,907,5e1b79fddbbc2deb1bda48c1889026417cce909ed0ae2af3595559a978f4627f,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/stim.csv,11611,ec0e7870731b71507997517947ecddd7e6b0699b01630aa93569edd486855658,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/visualF.csv,225,8bb40d22219363e1e1362ca106900123b372cccedb2aa29a7afb8e61b32d4992,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/visualN.csv,224,3dd54b965af8584e3b22c2ee6b40d290ba74c25b5adf92d5074be6b28c63b32b,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/worm.csv,1992,700d7cc297e1b04a17311d80567d50d39fc0b200a8f6b650156af0ebdbf3e6e0,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/frozen/worm_stats.csv,263,fe78744f04f0adaa670c249ed35885a111b1b007200a901d48d4066417c892ed,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/panels.csv,6921,b14945d982ed111617f67eb577c01cfd74bdffc94d82b5292288e94c3ec83e4f,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/panels.py,16976,b1506bdd36b714f6afea2235fddd3a4ceac248d9d946838fb8c95ad2e906ceb2,software,NMAS scientific implementation,MIT
+publication/source/F1a.csv,287,1eb3dd20d998d3d868904df9c86dd51e015bbe68b90995ea66473f10559c8a97,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1b.csv,772,02b4c6e7ac362a68829b5ec7ec7b6ea59f74c309a1670f429179f5ba14fc44c1,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1c.csv,413,6735e95d2bf1954b3f25052a1a92bb171388b06b6ff36948b798bebbb7958f08,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1d.csv,601,1179dccaf0b44c18fa5a0d11acb31abfdcf5bbacc83390c4bae9e1bf44eb8ed6,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1e.csv,1154,bf85a6fd47e61aa77f24b24930e86c791325670c2ed5086cad8580cbf6c3e33f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1f.csv,566,5f74285050b671459bc31c5c4eb3775010f870dbc55188e2760f4e506e62d9c6,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1g.csv,1075,5d839be3e684af6d8a5ac64c8911f86d56e3248a8af9d2f4c242c9376a38105a,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1h.csv,402,6a0e279ae1a5ff72670d7a09a9469abb30a085b2dbe32ae0754c2204d1d5dae9,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1i.csv,172,5d7fe2894beda7847eae8d17b2cf802cb030ede21055939c96d3b6603b384a41,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F1j.csv,158,697ab63190d276a16e51c1c54376882dd278af0412eb27c619ee110027d23671,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2a.csv,278,f66a18387f584c326945956dff56b7eb3283b30846f3bee8b8e2f1ac853ff64e,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2b.csv,254,de354e011e321d2103057586dd48c98e10795d92b524dc91dee7407826dd3e2f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2c.csv,571,9ab83f1ab5fc9eb7fbca5533be8a1b28f7753a96e0d3af89a4f624e1ba05aea0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2d.csv,174,94ecc364f17475cebd232774dcf4dc14bb8b29d5dcc994bbfe115d2fdb073f1f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2e.csv,420,500af42eda7e84bbc4cbc7344aabafef3cd417b9ea33a0504f3e8dd73a3bebbf,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2f.csv,433,207e88332e83235681cbdeaa2f6746d944f72d1515e80eaaac8b61a90c853771,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2g.csv,274,585667d950e56c444f038405d2bcaf02599dff72134bf3786eed01d060b0181d,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2h.csv,285,ecbd9d53819a3bc039ffd3c5d7c4ba3754ad9ed1e72a22391eb14c766129b590,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2i.csv,180,4fbefb57cbe9fcb03dc628870b624d9d86bb18318c93ff983b3fb32864a7e6a0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F2j.csv,231,7e0c454b14eebb6ecf1e69b8f93edfbeb6cc1beaf0a1201703d98c272e5735a0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3a.csv,291,4e38a30eb51f63f8e2aaafdfcd9c9955c1a3daf60ac9c7ea714bf6a84ad73cb0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3b.csv,625,cf84292634cc5afaa8696cebd0bcb984f9f2ff27e778bcbb9f5949501c174fc2,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3c.csv,6106,31e4185ba2b29410158606b2dd29ab04b4762765e94c7c30a0b0f02ed19502d1,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3d.csv,8252,4a8c3c9a8b5ec906d72360ebd53a2272be834817f18678774d53a4a1eaeb0cf1,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3e.csv,5642,cdb77833ca626402b6df79bf7c919da9b8e176f39c6433b58aac2bed143a495f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3f.csv,1671,96f00aca265276597a3a887f2ff6fc23b648bc0661676f871c44a75992dda976,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3g.csv,1668,148e9b89bed9f593161d84d2246a968f296dfeeef64bb8435bf5155698e50529,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3h.csv,899,a31966ead06ae2eb4a8f0e1edfc18d87ea729717375c15a30bc87265bc9a8414,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3i.csv,2971,00a62a2a837b199b802ee7ef91182b81090da37d60c4660aad33e9ec9110112e,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F3j.csv,235,735b898dd4bfd1f3bc9d712b5ba2234fb24ffd2f74634cb8fcd492b2c3700a9b,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4a.csv,279,7c890e5b0e228c33ab21dc625bf58626408ad09bea4783663f6be344f2a597ff,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4b.csv,1971,c5d17fa3a3bbc798179970e1a31fb2570f6bbc5ead44824c42929bf521cbe71b,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4c.csv,3593,29a0ea32e9378e344a42b16265ad7bb8b8f23b82ce63c2d68d3c6bcf17ef7e06,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4d.csv,3890,1486ce34b012286cf80cbc80380160d5cf1c219775af61568a11a51359e4df03,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4e.csv,1001,8deb68b9a381c7834bd5507037cc8139a1f772e407898a8325920b554f470942,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4f.csv,638,7c55c4448d66396ac513bc5c62ad4ec1bcd3f5b6cad96dd288eb4af32584c6c8,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4g.csv,2618,43444a847e1e988a398d81b08b8a86e9116a26de56f24bc11f6157aa3c30375f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4h.csv,402,07ac5175dc171b0e0570734dfdc80b539ae646f07319a8d72dac39f961faedc7,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4i.csv,795,c353b8e6f68e487c0358e761e89275e5a86a8e4dfcf6195b5b74cbfd5b96f5f7,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/F4j.csv,660,83aef5e5d1f0d506fd88cb956e99d9ce76f57078e1e9b5dc5903a3121f7db365,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1a.csv,2630,b7761e003dd5cba22a959a214c1035bbb0ab47919373b19e4a23a7a3b31bf013,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1b.csv,537,0f2ca0005efe8af79acf04972591795e2d789094c44d8baef21320c9d8628c2b,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1c.csv,534,fea82810cd6bdf5d06188deb69ade35270b7d01d3746b8ca50c8019a4422566d,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1d.csv,550,e8bd82649a9f65da15e97e4a0ece8ed83e01800b6b55136a0d0553e69dc5fdb2,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1e.csv,533,939a01979565b1a85eb1adf2760497d8cc64450eb2f5bd5ab7a50a1c2c27f0ec,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1f.csv,626,3ad7c7e7da8ed20f3c5874b57a2776590f54e15dc8903c7b7b90c0a68573afb0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1g.csv,724,d76fe299e7929438a13646148414b2ee5ba52637876272ee3061b207be9f50a2,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1h.csv,713,a0ccd1c36bb4476c549ed1119b3c3facaf2256ac32b194d2763407553fe1d408,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S1i.csv,244,6905754f527a5c8f24b76d4a7fab5ea259cef8b58474fc9b16db15a4db2547ab,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2a.csv,543,6bfa6b37b23549c87e6c16d18c5e227412aff4c96e6f3d4ed1d9b149af0c16ed,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2b.csv,536,0dd7273cc70223bdd77fcc8ee43f6eb53c25b2afeec86b246f2a0289bd140634,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2c.csv,556,9687a33c2714c74377b9d58e8341099d4d09d45729315e69ccc9aea467d30096,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2d.csv,295,89dd29b82ff601fc51fae88c968063e273d6a2e96c72cd373d1b918d35473674,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2e.csv,212,2c4baa98f33423224dc0f1cc3b358e11e2335979959043bbe740ba6348758415,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S2f.csv,511,155caccf113af5614f23c67fdc197a464b596c006bf51e9e2bed2c669e0546ef,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3a.csv,1651,202778cc729ac9307f618b81e52ede4b40422f6c968cc8f0335496e04fcade84,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3b.csv,1662,300d39ced21a1e0b3ae00e88f5db1925300df68e65fea69b10b6597277f14480,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3c.csv,1668,aa7d100536190841b2b953c7201968b6926f0806a712ec4cb7e95ad6a471d738,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3d.csv,1686,5e918394208f9d77e5baf83dd64181f0ffac0f05aab5af7bbaf5762c4d81d5b6,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3e.csv,1677,1074bf4b4defbe33ca06e0408b3fb306e691fd020fc58769ca6d4ae261eba3c3,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S3f.csv,3630,e1b481285716ce471fd4b538a777825787cf0bb1e3e887417728da182ccd7e1e,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4a.csv,404,7abf196b5826405667daf2a73cfc1b6d6501c3884cc7e20e3d326e438ef126d6,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4b.csv,592,6ec6f5d2bf0f73a678c1b3183f4bbb2f60ec2420a9292745b1bc6c20dbc778d0,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4c.csv,593,769f3447a6fac0ecc1d0727b198867899fa2ced7ce69d8d202d53a46cdcbb120,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4d.csv,587,eb4459fb656a887b4c0f7a8efcf1d7b4c687c0f471f16e03fef663212ea5d9c7,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4e.csv,576,582a864721cf7d02898662d04be219039b878b38f0f8233a6b051cbc02b74137,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4f.csv,572,0c1c1f295c7be4a97681fb558b707b778b24703b14a482e9caf69b26bf9d119d,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4g.csv,1076,15cac233a48853ed1318941addf0b53698392674a2b089d963443929b8837c67,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S4h.csv,1244,4fde0c472f6c5e0852b35cc4f98be77b23bbece8b2e4a1bc079baad40b4c1e9f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S5a.csv,740,dee91aff0e034f899262028569f2530aa55c21d96c04ab249f1fcc8c34a242a3,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S5b.csv,850,6e2cfe8c1eac6908e5144f6d469fa39c87a507e48099aaa0f5f9db314fcb247f,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S5c.csv,774,a871dd6436e7872be3f93921d26ccd17118328f6c8d6b1758330afd0ea992a22,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S5d.csv,747,f4c4ec3d0e59971abba186a8ab7f33bcce31fd9f35806649c2ba78d0c031b7b6,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6a.csv,323,0839c4b432e7dc801c727634e9388539207fe63d7b423a711798aa1e35c9dda5,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6b.csv,407,5db4a991e5c80e7af4391461c0d8420564eccc4ba10143da36dcf56c7b8f85be,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6c.csv,454,fa1897a2ba64a09b2e424f0984e7de12cafd0b65bba22b66bb0913727406c9b4,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6d.csv,600,99f7a37214c1f875a0cf01f7569c448e2a821ab01b2580a2acba148e225f661b,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6e.csv,633,2d418ad9139bf62e8e6c1c0fd3b39c5a1d931162db94a228b2b825488fc99337,panel data,publication/panels.py,See docs/data-availability.md
+publication/source/S6f.csv,660,83aef5e5d1f0d506fd88cb956e99d9ce76f57078e1e9b5dc5903a3121f7db365,panel data,publication/panels.py,See docs/data-availability.md
+publication/species.csv,662,2742a60a83fb4602deb0b9171930866f61abf80c725ba9b8275ade0eaf3de918,derived results,NMAS V11 curated summaries,See docs/data-availability.md
+publication/tables/Interaction_variants.csv,1094,6eab0d95bbc168062b046497b426686d02a504221ec47cd57019bfff36d49ecf,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Source_keys.csv,4368,10aa15a16df3c135159e9260b9332ab3c573de01e2ba00c750b5c61ecaf57df2,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table1.csv,4766,3eadfc5a8506b219f304e07f1e793d7fae7e03b3655e8b6be971f6693b21c60c,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table1_cohorts.csv,1718,d6286b301c3373daff920c61133c8af9d6b3e1dae3be8e137cf168dfac2a427c,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table1_species.csv,662,2742a60a83fb4602deb0b9171930866f61abf80c725ba9b8275ade0eaf3de918,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table2.csv,4773,a43564a2816463c482979966122a89d21d171d0bc3db34c60364cbb3cc533bea,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table3.csv,9390,a05053a18d702d69a3dbe2b5c742a00a132d41b162a9217269fdc8c118acd771,derived results,publication/panels.py,See docs/data-availability.md
+publication/tables/Table4.csv,928,d3380774e983fd72f540e71e121071e23efd44f8d11d1f8e47f39b019a7f7430,derived results,publication/panels.py,See docs/data-availability.md
+pyproject.toml,447,1268b7d53e7cf86306f7a544b55e8877af546193cf749e46791c6803326ab5a1,metadata,NMAS companion,See docs/data-availability.md
+README.md,4435,bf1a58ce5b542d8b5953a752d5e3344f5f12644b37c756a9bd9ade75e0b8063b,documentation,NMAS companion,See docs/data-availability.md
+README.zh-CN.md,4048,ccb3608502f04c6831a330c600c2dfa7c27ca31c4a6bc22ba5e9894225a0a040,documentation,NMAS companion,See docs/data-availability.md
+reproduce.py,5975,f8aff78474354e5d4229f9bf1e03a5bcc4ad2c25fd4db5576fb832c69b17134d,software,NMAS scientific implementation,MIT
+requirements.txt,61,630f27121e1dbaa467b4229cbdda6c1295b5751f65dc7e621a47ce7e7e11a7a7,metadata,NMAS companion,See docs/data-availability.md
+results/checks.json,526,65d6bf0d0649e8a721f3e9d5089852000fcab49dc97fa03e7765f3f5d0677847,metadata,analysis.py,See docs/data-availability.md
+results/coordination.csv,5762,e60dc528f7b14693843fc4c370b7ab621eaeaecd97d7cea6f57d28509ec79e65,derived results,analysis.py,See docs/data-availability.md
+results/local_minus_random.csv,727,aca0d528d79b683c18fb23786f04dfbfc8de9827d4155b535dd48c907d8f46ee,derived results,analysis.py,See docs/data-availability.md
+results/paired_effects.csv,9443,240cb775349d25a84448480604679d7b68730163d4580a21f1ff784e047a2771,derived results,analysis.py,See docs/data-availability.md
+results/rates.csv,354,0cdc5761a107b07d749747e59329e5e1af752d55b0e97aabee05545abda7721a,derived results,analysis.py,See docs/data-availability.md
+results/rescue_percent.csv,273,0a1da8e2b35b47b011c701c5fc030740ba074c79d0a39414baaad662ba0e8ca9,derived results,analysis.py,See docs/data-availability.md
+results/simulation_rates.csv,711,6e35e0bcfd28ce4c92af6effb0866e1439faad699109b384fd74801bc6404f05,derived results,analysis.py,See docs/data-availability.md
+results/tcn-contrasts.csv,1940,c2f0343424c5bc4727c84e606b3e1a851d30440e6d98064ad3f5de06008ccb9b,derived results,analysis.py,See docs/data-availability.md
+STATISTICAL_RESULTS_REPORT.md,30685,5d0d8a090b5d4a4167d7cef08a6cf136e5835d5ac991700ca745e936c4744f0e,documentation,NMAS companion,See docs/data-availability.md
+tests/test_methods.py,1496,9c9a6106c9b732409e5d1a1eec7987b3f072804cd6ae8a9345d8f7f2ce8be249,software,NMAS scientific implementation,MIT

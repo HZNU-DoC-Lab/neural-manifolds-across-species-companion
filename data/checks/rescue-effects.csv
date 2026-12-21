@@ -1,0 +1,81 @@
+bank,family,task,method,contrast,holm_family,status,mean_pp,lo,hi,p,positive,tied,negative,holm
+primary,modular_gru,maintenance,1,cut,primary,estimated,-33.4375,-38.28125,-28.90625,0.0001,0.0,0.0,20.0,0.0005
+primary,modular_gru,maintenance,1,gain,primary,estimated,4.375,-0.9375,10.15625,0.1497,13.0,1.0,6.0,0.2994
+primary,modular_gru,maintenance,1,sham_diff,primary,estimated,10.78125,4.21875,17.34375,0.0059,15.0,1.0,4.0,0.0177
+primary,modular_gru,maintenance,1,gap,primary,estimated,-29.375,-35.46875,-23.90625,0.0001,0.0,0.0,20.0,0.0005
+primary,modular_gru,maintenance,1,selectivity,primary,estimated,4.375,-0.9375,10.15625,0.1497,13.0,1.0,6.0,0.2994
+primary,modular_gru,maintenance,2,cut,secondary,estimated,-33.4375,-38.28125,-28.90625,0.0001,0.0,0.0,20.0,0.0035
+primary,modular_gru,maintenance,2,gain,secondary,estimated,18.90625,12.1875,25.78125,0.0001,18.0,1.0,1.0,0.0035
+primary,modular_gru,maintenance,2,sham_diff,secondary,estimated,26.5625,20.78125,32.8125,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,maintenance,2,gap,secondary,estimated,-14.84375,-19.21875,-10.625,0.0001,0.0,1.0,19.0,0.0035
+primary,modular_gru,maintenance,2,selectivity,secondary,estimated,19.0625,12.34375,25.78125,0.0001,17.0,3.0,0.0,0.0035
+primary,modular_rnn,maintenance,1,cut,secondary,estimated,-10.0,-19.6875,0.9375,0.0856,6.0,0.0,14.0,1.0
+primary,modular_rnn,maintenance,1,gain,secondary,estimated,-2.5,-6.5625,1.5625,0.2846,6.0,2.0,12.0,1.0
+primary,modular_rnn,maintenance,1,sham_diff,secondary,estimated,3.59375,-4.84375,12.1875,0.4504,11.0,1.0,8.0,1.0
+primary,modular_rnn,maintenance,1,gap,secondary,estimated,-8.4375,-15.78125,-1.875,0.0284,6.0,2.0,12.0,0.3976
+primary,modular_rnn,maintenance,1,selectivity,secondary,estimated,-2.5,-6.5625,1.5625,0.2846,6.0,2.0,12.0,1.0
+primary,modular_rnn,maintenance,2,cut,secondary,estimated,-10.0,-19.6875,0.9375,0.0856,6.0,0.0,14.0,1.0
+primary,modular_rnn,maintenance,2,gain,secondary,estimated,16.71875,9.21875,25.3125,0.0002,16.0,2.0,2.0,0.0038
+primary,modular_rnn,maintenance,2,sham_diff,secondary,estimated,22.65625,15.625,30.15625,0.0002,18.0,2.0,0.0,0.0038
+primary,modular_rnn,maintenance,2,gap,secondary,estimated,10.78125,0.9335937500000013,21.40625,0.0618,11.0,1.0,8.0,0.8034
+primary,modular_rnn,maintenance,2,selectivity,secondary,estimated,-1.71875,-12.03125,7.1875,0.7568,11.0,2.0,7.0,1.0
+primary,modular_gru,accumulation,1,cut,secondary,estimated,-40.78125,-44.84375,-36.71875,0.0001,0.0,0.0,20.0,0.0035
+primary,modular_gru,accumulation,1,gain,secondary,estimated,20.0,15.3125,24.84375,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,accumulation,1,sham_diff,secondary,estimated,29.0625,23.90625,34.21875,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,accumulation,1,gap,secondary,no original E,,,,,,,,
+primary,modular_gru,accumulation,1,selectivity,secondary,estimated,20.0,15.3125,24.84375,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,accumulation,2,cut,secondary,estimated,-40.78125,-44.84375,-36.71875,0.0001,0.0,0.0,20.0,0.0035
+primary,modular_gru,accumulation,2,gain,secondary,estimated,34.53125,30.15234375,39.0625,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,accumulation,2,sham_diff,secondary,estimated,46.5625,40.46875,52.5,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_gru,accumulation,2,gap,secondary,no original E,,,,,,,,
+primary,modular_gru,accumulation,2,selectivity,secondary,estimated,34.6875,30.15625,39.0625,0.0001,20.0,0.0,0.0,0.0035
+primary,modular_rnn,accumulation,1,cut,secondary,estimated,-23.75,-30.9375,-16.875,0.0001,0.0,0.0,20.0,0.0035
+primary,modular_rnn,accumulation,1,gain,secondary,estimated,2.03125,-2.1875,6.71875,0.4488,9.0,4.0,7.0,1.0
+primary,modular_rnn,accumulation,1,sham_diff,secondary,estimated,20.46875,10.3125,32.34765624999994,0.001,15.0,2.0,3.0,0.017
+primary,modular_rnn,accumulation,1,gap,secondary,no original E,,,,,,,,
+primary,modular_rnn,accumulation,1,selectivity,secondary,estimated,2.03125,-2.1875,6.71875,0.4488,9.0,4.0,7.0,1.0
+primary,modular_rnn,accumulation,2,cut,secondary,estimated,-23.75,-30.9375,-16.875,0.0001,0.0,0.0,20.0,0.0035
+primary,modular_rnn,accumulation,2,gain,secondary,estimated,10.46875,4.21875,17.5,0.0093,13.0,2.0,5.0,0.13949999999999999
+primary,modular_rnn,accumulation,2,sham_diff,secondary,estimated,32.1875,24.375,40.0,0.0001,19.0,1.0,0.0,0.0035
+primary,modular_rnn,accumulation,2,gap,secondary,no original E,,,,,,,,
+primary,modular_rnn,accumulation,2,selectivity,secondary,estimated,10.78125,4.6875,17.660156249999943,0.0055,14.0,2.0,4.0,0.088
+check,modular_gru,maintenance,1,cut,sensitivity,estimated,-33.8671875,-35.72265625,-31.913818359375004,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,maintenance,1,gain,sensitivity,estimated,5.263671875,2.900390625,7.63671875,0.0008,16.0,0.0,4.0,0.0128
+check,modular_gru,maintenance,1,sham_diff,sensitivity,estimated,5.17578125,3.037109375,7.59765625,0.0001,17.0,0.0,3.0,0.004
+check,modular_gru,maintenance,1,gap,sensitivity,estimated,-28.359375,-30.410400390625,-26.259765625,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,maintenance,1,selectivity,sensitivity,estimated,5.263671875,2.900390625,7.63671875,0.0008,16.0,0.0,4.0,0.0128
+check,modular_gru,maintenance,2,cut,sensitivity,estimated,-33.8671875,-35.72265625,-31.913818359375004,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,maintenance,2,gain,sensitivity,estimated,19.892578125,16.23046875,23.740234375,0.0001,20.0,0.0,0.0,0.004
+check,modular_gru,maintenance,2,sham_diff,sensitivity,estimated,21.2109375,16.230224609375,26.474609375,0.0001,20.0,0.0,0.0,0.004
+check,modular_gru,maintenance,2,gap,sensitivity,estimated,-13.73046875,-17.490478515625,-9.990234375,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,maintenance,2,selectivity,sensitivity,estimated,19.833984375,16.19140625,23.671875,0.0001,20.0,0.0,0.0,0.004
+check,modular_rnn,maintenance,1,cut,sensitivity,estimated,-16.083984375,-26.777587890625,-3.466796875,0.0187,5.0,0.0,15.0,0.2431
+check,modular_rnn,maintenance,1,gain,sensitivity,estimated,1.611328125,-3.33056640625,6.005859375,0.5185,12.0,0.0,8.0,1.0
+check,modular_rnn,maintenance,1,sham_diff,sensitivity,estimated,2.08984375,-4.5322265625,8.886962890624996,0.57,13.0,0.0,7.0,1.0
+check,modular_rnn,maintenance,1,gap,sensitivity,estimated,-9.384765625,-14.521728515625,-4.1013183593750036,0.0035,5.0,0.0,15.0,0.049
+check,modular_rnn,maintenance,1,selectivity,sensitivity,estimated,1.611328125,-3.33056640625,6.005859375,0.5185,12.0,0.0,8.0,1.0
+check,modular_rnn,maintenance,2,cut,sensitivity,estimated,-16.083984375,-26.777587890625,-3.466796875,0.0187,5.0,0.0,15.0,0.2431
+check,modular_rnn,maintenance,2,gain,sensitivity,estimated,21.07421875,15.536865234375,27.021728515624996,0.0002,19.0,0.0,1.0,0.004
+check,modular_rnn,maintenance,2,sham_diff,sensitivity,estimated,19.990234375,15.576171875,24.51245117187499,0.0002,19.0,0.0,1.0,0.004
+check,modular_rnn,maintenance,2,gap,sensitivity,estimated,10.078125,1.249755859375,19.131347656249993,0.0441,14.0,0.0,6.0,0.4851
+check,modular_rnn,maintenance,2,selectivity,sensitivity,estimated,3.65234375,-6.740234374999999,12.754150390624996,0.4769,14.0,0.0,6.0,1.0
+check,modular_gru,accumulation,1,cut,sensitivity,estimated,-41.4453125,-45.556884765625,-37.138671875,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,accumulation,1,gain,sensitivity,estimated,21.46484375,16.435302734375,26.42578125,0.0001,19.0,0.0,1.0,0.004
+check,modular_gru,accumulation,1,sham_diff,sensitivity,estimated,31.083984375,26.25,35.615234375,0.0001,20.0,0.0,0.0,0.004
+check,modular_gru,accumulation,1,gap,sensitivity,no original E,,,,,,,,
+check,modular_gru,accumulation,1,selectivity,sensitivity,estimated,21.46484375,16.435302734375,26.42578125,0.0001,19.0,0.0,1.0,0.004
+check,modular_gru,accumulation,2,cut,sensitivity,estimated,-41.4453125,-45.556884765625,-37.138671875,0.0001,0.0,0.0,20.0,0.004
+check,modular_gru,accumulation,2,gain,sensitivity,estimated,35.17578125,30.869140625,39.287109375,0.0001,20.0,0.0,0.0,0.004
+check,modular_gru,accumulation,2,sham_diff,sensitivity,estimated,45.5078125,40.0,50.850585937499986,0.0001,20.0,0.0,0.0,0.004
+check,modular_gru,accumulation,2,gap,sensitivity,no original E,,,,,,,,
+check,modular_gru,accumulation,2,selectivity,sensitivity,estimated,35.166015625,30.86865234375,39.267578125,0.0001,20.0,0.0,0.0,0.004
+check,modular_rnn,accumulation,1,cut,sensitivity,estimated,-23.994140625,-29.873046875,-17.900390625,0.0001,0.0,0.0,20.0,0.004
+check,modular_rnn,accumulation,1,gain,sensitivity,estimated,2.314453125,0.224609375,4.482421875,0.0478,15.0,1.0,4.0,0.4851
+check,modular_rnn,accumulation,1,sham_diff,sensitivity,estimated,21.669921875,12.567626953125,31.865478515624996,0.0002,18.0,0.0,2.0,0.004
+check,modular_rnn,accumulation,1,gap,sensitivity,no original E,,,,,,,,
+check,modular_rnn,accumulation,1,selectivity,sensitivity,estimated,2.314453125,0.224609375,4.482421875,0.0478,15.0,1.0,4.0,0.4851
+check,modular_rnn,accumulation,2,cut,sensitivity,estimated,-23.994140625,-29.873046875,-17.900390625,0.0001,0.0,0.0,20.0,0.004
+check,modular_rnn,accumulation,2,gain,sensitivity,estimated,10.15625,6.893798828125,13.906494140624996,0.0001,19.0,0.0,1.0,0.004
+check,modular_rnn,accumulation,2,sham_diff,sensitivity,estimated,33.92578125,27.44140625,40.556884765625,0.0001,20.0,0.0,0.0,0.004
+check,modular_rnn,accumulation,2,gap,sensitivity,no original E,,,,,,,,
+check,modular_rnn,accumulation,2,selectivity,sensitivity,estimated,10.52734375,7.2265625,14.209228515624996,0.0001,19.0,0.0,1.0,0.004

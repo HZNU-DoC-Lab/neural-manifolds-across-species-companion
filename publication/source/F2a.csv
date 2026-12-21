@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source
+Awake,0,,design,0,order,design
+Isoflurane,0,,design,1,order,design
+Recovery,0,,design,2,order,design
+Baseline  −500 to 0 ms,1,,design,0,order,design
+Pulse  0 ms,1,,design,1,order,design
+Response  25–500 ms,1,,design,2,order,design

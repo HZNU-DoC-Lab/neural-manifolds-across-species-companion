@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source,n
+H,Same,,estimate,0.4018470513761418,r,@lip-controls,1
+H,Mean other,,estimate,0.314270287213502,r,@lip-controls,1
+H,Shuffled,,estimate,-0.0174716109293974,r,@lip-controls,1
+Jones,Same,,estimate,0.3012975467970203,r,@lip-controls,1
+Jones,Mean other,,estimate,0.2865182371474933,r,@lip-controls,1
+Jones,Shuffled,,estimate,-0.0130998933390008,r,@lip-controls,1
