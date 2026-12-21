@@ -1,5 +1,7 @@
 # Analysis figures F1–F21
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../docs/results-map.md) · [Data](../docs/data-availability.md)
+
 These labels refer only to the [additional figures](../figures/analysis/). For the paper see the [results map](results-map.md).
 
 ## Images and operations

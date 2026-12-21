@@ -1,5 +1,7 @@
 # Statistical Results Report
 
+[English](README.md) · [中文](README.zh-CN.md) · [Reproduction](docs/reproduction.md) · [Results](docs/results-map.md) · [Data](docs/data-availability.md)
+
 **Neural Manifolds Across Species · V11 evidence · companion v0.1.0**
 
 [Panel index](publication/panels.csv) · [Methods](docs/methods.md) · [Cohorts](publication/cohorts.csv) · [All 18 comparisons](publication/tables/Table1.csv) · [Reproduction](docs/reproduction.md)

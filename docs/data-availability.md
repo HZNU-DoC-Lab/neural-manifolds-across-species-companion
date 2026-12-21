@@ -1,5 +1,7 @@
 # Data availability
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../docs/results-map.md)
+
 This release contains derived statistics, model-level scores and the plotting values required for the paper. [Cohorts](../publication/cohorts.csv) identifies the unit and the selection for each biological analysis. [Source keys](../publication/tables/Source_keys.csv) identifies the exact numerical inputs used to assemble the panels.
 
 ## Original sources

@@ -1,12 +1,27 @@
-# Neural Manifolds Across Species
+# Neural Manifolds Across Species｜跨物种神经流形
 
-论文 **Representational similarity dissociates from learning convergence and behavioural readout** 的代码与统计结果。
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#快速上手)
+[![Release](https://img.shields.io/github/v/release/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/releases)
+[![License](https://img.shields.io/badge/license-MIT-22863a?style=flat)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion)
+[![Stars](https://img.shields.io/github/stars/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/stargazers)
+[![Forks](https://img.shields.io/github/forks/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/forks)
 
 [English](README.md) · [统计报告](STATISTICAL_RESULTS_REPORT.md) · [论文图表与源数据](docs/results-map.md) · [研究方法](docs/methods.md) · [复现说明](docs/reproduction.md) · [数据来源](docs/data-availability.md) · [下载](DOWNLOADS.md)
 
-## 研究问题
+本仓库提供以下文稿的配套代码和材料。
 
-两个系统做对同一道题时，内部会用相同的方式组织信息吗？能从神经活动中读出记忆，是否意味着系统能用这段记忆做出正确选择？我们用五项研究对照了生物神经记录与人工神经网络。
+**Representational similarity dissociates from learning convergence and behavioural readout**
+
+[Neural Manifolds Across Species Research Team, HZNU-DoC-Lab](CITATION.cff)
+
+## 研究概述
+
+我们通过五项研究比较生物与人工神经网络如何表征刺激、学习任务和使用记忆。在循环网络的记忆任务中，通信中断后更换读取器，可以恢复部分损失的正确率。
+
+[![通信、局部信息与行为](publication/figures/F4.png)](publication/figures/F4.pdf)
+
+**图 4** 的 c 面板显示独立解码器能读出什么，g 面板显示模型换用不同读取方式后能答对多少题。[面板源表](publication/panels.csv) · [全部对照](publication/tables/Table3.csv)
 
 ## 主要发现
 
@@ -20,11 +35,9 @@
 
 方括号为单项效应的 95% 区间。18 项比较中，15 项完成限定开发检验，3 项有描述性分析，正式独立验证仍为 0 项。
 
-[![通信、局部信息与行为](publication/figures/F4.png)](publication/figures/F4.pdf)
+## 快速上手
 
-**图 4** 的 c 面板显示独立解码器能读出什么，g 面板显示模型换用不同读取方式后能答对多少题。[面板源表](publication/panels.csv) · [全部对照](publication/tables/Table3.csv)
-
-## 快速复现
+### 环境与命令
 
 建议使用独立的 Python 3.12 环境，在仓库根目录执行。
 
@@ -33,7 +46,22 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
+### 预期输出
+
 程序校验文件、复算统计量并核对 79 个面板，将 4 张主图、6 张补图和 21 张分析图写入 `outputs/`。只核对统计与表格可执行 `python reproduce.py --tables-only`。
+
+## 图表与分析
+
+[面板生成](publication/panels.py) · [统计代码](analysis.py)
+
+[分析指南](docs/results-map.md) · 运行 [reproduce.py](reproduce.py) 重绘论文图。每行列出一个示例面板。
+
+| 图号或分析 | 图件、代码或方法 | 来源 |
+| --- | --- | --- |
+| 1 | [F1.png](publication/figures/F1.png) | [F1a.csv](publication/source/F1a.csv) |
+| 2 | [F2.png](publication/figures/F2.png) | [F2a.csv](publication/source/F2a.csv) |
+| 3 | [F3.png](publication/figures/F3.png) | [F3a.csv](publication/source/F3a.csv) |
+| 4 | [F4.png](publication/figures/F4.png) | [F4a.csv](publication/source/F4a.csv) |
 
 ## 复现范围
 
@@ -49,7 +77,7 @@ python reproduce.py
 | [figures/analysis](figures/analysis/) | 采用独立编号的分析图 |
 | [tests](tests/) | 软件检查 |
 
-## 数据
+## 数据获取
 
 请查看[来源及使用条件](docs/data-availability.md)和[文件清单](MANIFEST.csv)。库中不含原始记录、刺激图片、参与者身份对应表或模型权重。
 
@@ -60,3 +88,7 @@ python reproduce.py
 ## 许可
 
 本项目自有代码采用 [MIT 许可证](LICENSE)。图表、数值结果、第三方数据和模型资产分别遵循相应使用条件。
+
+## 联系与反馈
+
+如有代码或复现问题，请在 [Issues](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/issues) 中附上所用版本和运行命令。

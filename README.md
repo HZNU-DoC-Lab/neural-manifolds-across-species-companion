@@ -1,12 +1,27 @@
 # Neural Manifolds Across Species
 
-Paper companion for **Representational similarity dissociates from learning convergence and behavioural readout**.
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#getting-started)
+[![Release](https://img.shields.io/github/v/release/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/releases)
+[![License](https://img.shields.io/badge/license-MIT-22863a?style=flat)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion)
+[![Stars](https://img.shields.io/github/stars/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/stargazers)
+[![Forks](https://img.shields.io/github/forks/HZNU-DoC-Lab/neural-manifolds-across-species-companion?style=flat)](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/forks)
 
 [中文](README.zh-CN.md) · [Statistical Results Report](STATISTICAL_RESULTS_REPORT.md) · [Figures and source data](docs/results-map.md) · [Methods](docs/methods.md) · [Reproduction](docs/reproduction.md) · [Data availability](docs/data-availability.md) · [Downloads](DOWNLOADS.md)
 
-## Research question
+This repository contains code and supporting materials for the following manuscript.
 
-When two systems solve the same task, do they represent it in the same way? If a memory can still be decoded, can the system use it to make a choice? We compare neural recordings and artificial networks across five studies.
+**Representational similarity dissociates from learning convergence and behavioural readout**
+
+[Neural Manifolds Across Species Research Team, HZNU-DoC-Lab](CITATION.cff)
+
+## Overview
+
+Across five studies, we compared how biological and artificial networks represent stimuli, learn tasks and use stored information. In a recurrent memory task, a new readout recovered part of the accuracy lost when communication was interrupted.
+
+[![Communication, local decoding and behavioural readout in recurrent networks](publication/figures/F4.png)](publication/figures/F4.pdf)
+
+**Figure 4.** Panel c shows what a separate decoder could read. Panel g shows what the network could do when its readout changed. [Panel data](publication/panels.csv) · [All contrasts](publication/tables/Table3.csv)
 
 ## Main findings
 
@@ -20,11 +35,9 @@ When two systems solve the same task, do they represent it in the same way? If a
 
 Brackets give marginal 95% intervals. The 18 comparisons include 15 development tests and three descriptive analyses. None has completed formal independent confirmation.
 
-[![Communication, local decoding and behavioural readout in recurrent networks](publication/figures/F4.png)](publication/figures/F4.pdf)
+## Getting started
 
-**Figure 4.** Panel c shows what a separate decoder could read. Panel g shows what the network could do when its readout changed. [Panel data](publication/panels.csv) · [All contrasts](publication/tables/Table3.csv)
-
-## Quick start
+### Environment and commands
 
 Use Python 3.12 in a fresh environment. Run from the repository root.
 
@@ -33,13 +46,28 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The command verifies the file manifest, recalculates statistics, checks 79 panels and writes four main figures, six supplementary figures and 21 analysis figures under `outputs/`. Use `python reproduce.py --tables-only` to skip drawing.
+### Expected outputs
+
+The command checks that listed files exist, recalculates statistics, checks 79 panels and writes four main figures, six supplementary figures and 21 analysis figures under `outputs/`. Use `python reproduce.py --tables-only` to skip drawing.
+
+## Figures and analyses
+
+[Panel assembly](publication/panels.py) · [Statistical code](analysis.py)
+
+[Analysis guide](docs/results-map.md) · Run [reproduce.py](reproduce.py) to render the figures. Each row links one example panel.
+
+| Figure or analysis | Figure, code or method | Source |
+| --- | --- | --- |
+| 1 | [F1.png](publication/figures/F1.png) | [F1a.csv](publication/source/F1a.csv) |
+| 2 | [F2.png](publication/figures/F2.png) | [F2a.csv](publication/source/F2a.csv) |
+| 3 | [F3.png](publication/figures/F3.png) | [F3a.csv](publication/source/F3a.csv) |
+| 4 | [F4.png](publication/figures/F4.png) | [F4a.csv](publication/source/F4a.csv) |
 
 ## Reproduction scope
 
 The starting point is the released set of derived measurements. You can repeat the comparator selection, seed-level tests and figure assembly offline. Refitting encoders on signals, learning the original networks and repeating interventions require additional inputs. The [reproduction guide](docs/reproduction.md) separates those steps.
 
-## Repository guide
+## Repository structure
 
 | Directory | Contents |
 | --- | --- |
@@ -49,7 +77,7 @@ The starting point is the released set of derived measurements. You can repeat t
 | [figures/analysis](figures/analysis/) | Additional plots with their own numbering |
 | [tests](tests/) | Small software checks |
 
-## Data
+## Data availability
 
 See [source access and reuse terms](docs/data-availability.md) and the [file manifest](MANIFEST.csv). The repository contains no raw recordings, image stimuli, participant key or model checkpoints.
 
@@ -60,3 +88,7 @@ Cite the [software release](CITATION.cff) and the sources used in your analysis.
 ## License
 
 The project's original software is available under the [MIT License](LICENSE). Figures, numerical results, third-party data and model assets have separate terms.
+
+## Contact
+
+For questions about the code or results, [open an issue](https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion/issues). Include the version and the command you ran.

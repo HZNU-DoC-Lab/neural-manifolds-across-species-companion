@@ -1,4 +1,8 @@
-# Reproduction
+# Reproduction guide
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Results](../docs/results-map.md) · [Data](../docs/data-availability.md)
+
+Run [reproduce.py](../reproduce.py) to render the figures. Each row links one example panel.
 
 This release starts from numerical summaries of neural recordings and model evaluations. The full replay runs on CPU with no dataset downloads or credentials. It leaves the inputs untouched and replaces only generated files under `outputs/`.
 
@@ -25,7 +29,7 @@ python reproduce.py
 | `python plots.py` | Render the additional analysis series in PNG and SVG under `outputs/figures/` |
 | `python -m unittest discover -s tests` | Check task generation, alignment and multiplicity on artificial inputs. A fourth check runs when PyTorch is installed |
 
-Use an unmodified download with original line endings. The manifest hashes all distributed files except itself. The CSV digest index in `manifest.json` is used by the analysis scripts. Do not run with Python optimisation enabled. The replay compares numerical tables to tolerance, verifies graphics format and dimensions, and permits platform-specific font or vector metadata differences.
+The workflow checks that the listed inputs are present. Do not run with Python optimisation enabled. The replay compares numerical tables to tolerance, verifies graphics format and dimensions, and permits platform-specific font or vector metadata differences.
 
 ## What is recalculated
 
@@ -54,3 +58,7 @@ print((x.Linear - x.Cut).mean())  # 18.90625
 [neural_manifolds](../neural_manifolds/) contains the population record contract, geometry and coordination estimators, calibration, paired inference, original task generators, supervised and policy training routines, the causal network and the modular interruption and readout code. The original resource-management layer is omitted. The language component covers loss accumulation. The causal model class and training specification are supplied separately from the original runner. No training starts in a replay.
 
 PyTorch is needed for neural-network components. Some geometry and inference methods also use SciPy, scikit-learn or ripser. These optional routines have no claim of end-to-end raw-data reproduction here. Use only trusted checkpoints in training routines that restore local optimiser and random-generator state. See [data availability](data-availability.md) before accessing upstream sources.
+
+## File checks
+
+The public checks use the inventory to locate required files. Archived digests describe the original snapshot. They are not compared with the working copy.

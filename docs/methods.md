@@ -1,5 +1,7 @@
 # Methods
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../docs/results-map.md) · [Data](../docs/data-availability.md)
+
 [Results map](results-map.md) · [Statistical report](../STATISTICAL_RESULTS_REPORT.md) · [Sample units](../publication/cohorts.csv)
 
 ## Observations and predictions

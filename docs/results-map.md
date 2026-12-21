@@ -1,4 +1,6 @@
-# Results map
+# Figures and analyses
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Data](../docs/data-availability.md)
 
 [Statistical Results Report](../STATISTICAL_RESULTS_REPORT.md) · [79-panel index](../publication/panels.csv) · [Source keys and hashes](../publication/tables/Source_keys.csv)
 
