@@ -1,0 +1,5 @@
+label,group,subject,kind,value,unit,source,n
+Baseline,Awake,,estimate,5.520979376571566,Hz,#F1,17
+Response,Awake,,estimate,5.605019630101986,Hz,#F1,17
+Baseline,Iso,,estimate,1.346337914562344,Hz,#F1,17
+Response,Iso,,estimate,1.3010655349209954,Hz,#F1,17

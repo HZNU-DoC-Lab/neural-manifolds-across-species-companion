@@ -1,0 +1,13 @@
+/private_materials/
+/raw/
+/weights/
+/outputs/
+/.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.nwb
+*.edf
+*.env
+.DS_Store

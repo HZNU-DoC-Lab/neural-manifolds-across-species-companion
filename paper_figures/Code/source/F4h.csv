@@ -1,0 +1,5 @@
+label,group,subject,kind,value,unit,source,lo,hi,n,p,holm
+Align − cut,,,estimate,4.375,pp,@rescue-effects,-0.9375,10.15625,20,0.1497,0.2994
+Fit − cut,,,estimate,18.90625,pp,@rescue-effects,12.1875,25.78125,20,0.0001,0.0035
+Fit − sham,,,estimate,26.5625,pp,@rescue-effects,20.78125,32.8125,20,0.0001,0.0035
+Fit − rejoin,,,estimate,-14.84375,pp,@rescue-effects,-19.21875,-10.625,20,0.0001,0.0035

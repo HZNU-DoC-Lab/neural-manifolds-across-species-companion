@@ -1,0 +1,9 @@
+label,group,subject,kind,value,unit,source,lo,hi,n,p,holm
+GRU mem,32,,estimate,10.78125,pp,@rescue-effects,4.21875,17.34375,20,0.0059,0.0177
+GRU mem,512,,estimate,5.17578125,pp,@rescue-effects,3.037109375,7.59765625,20,0.0001,0.004
+GRU acc,32,,estimate,29.0625,pp,@rescue-effects,23.90625,34.21875,20,0.0001,0.0035
+GRU acc,512,,estimate,31.083984375,pp,@rescue-effects,26.25,35.615234375,20,0.0001,0.004
+RNN mem,32,,estimate,3.59375,pp,@rescue-effects,-4.84375,12.1875,20,0.4504,1.0
+RNN mem,512,,estimate,2.08984375,pp,@rescue-effects,-4.5322265625,8.886962890624996,20,0.57,1.0
+RNN acc,32,,estimate,20.46875,pp,@rescue-effects,10.3125,32.34765624999994,20,0.001,0.017
+RNN acc,512,,estimate,21.669921875,pp,@rescue-effects,12.567626953125,31.865478515624996,20,0.0002,0.004

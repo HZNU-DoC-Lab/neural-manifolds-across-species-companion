@@ -1,0 +1,9 @@
+model,task,n,change,lo,hi,holm,series,source
+modular_rnn,maintenance,20,2.541621933254022,1.427511911528214,3.720145435931697,0.0006,"V2 development, Table 1",original_interaction
+modular_rnn,accumulation,20,4.722882251751607,3.0124460351125664,6.346922999942052,0.0006,"V2 development, Table 1",original_interaction
+modular_gru,maintenance,20,-7.907173341076488,-9.105418263948224,-6.746622230371526,0.0004,"V2 development, Table 1",original_interaction
+modular_gru,accumulation,20,-76.21130412261473,-86.29770015371608,-66.27514151199225,0.0004,"V2 development, Table 1",original_interaction
+modular_gru,accumulation,20,28.55506526919317,17.008243750529903,40.99533460174439,0.0004,full dose exchange-span,@effects
+modular_gru,maintenance,20,0.31576800764248897,-0.5723284453707154,1.3195847406327035,0.5681,full dose exchange-span,@effects
+modular_rnn,accumulation,20,1.2127302153349542,-0.6736998634649176,3.1734350624110284,0.4748,full dose exchange-span,@effects
+modular_rnn,maintenance,20,-3.900339694687812,-5.863404695363886,-1.7910440164579975,0.0069,full dose exchange-span,@effects

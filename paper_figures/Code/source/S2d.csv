@@ -1,0 +1,3 @@
+label,group,subject,kind,value,unit,source,lo,hi,n,p,holm
+All,,,estimate,-0.15996998449951355,Scaled MSE,@rate-control,-0.383633014669668,0.022474002245861147,8,0.171875,1.0
+Attainable,,,estimate,-0.1026661308291934,Scaled MSE,rate_support,-0.2763771611220773,0.06255080419413377,7,0.296875,1.0

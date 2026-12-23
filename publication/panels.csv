@@ -1,0 +1,84 @@
+panel,title,rows,unit,input,file,figure,display
+F1a,Cross-system designs,6,order,design,source/F1a.csv,figures/F1.png,native CSV units
+F1b,Error reduction,4,MSE × 1000,#F17,source/F1b.csv,figures/F1.png,native CSV units
+F1c,Visual correspondence,2,r,#F17,source/F1c.csv,figures/F1.png,native CSV units
+F1d,Discrimination,6,Δr,disc,source/F1d.csv,figures/F1.png,native CSV units
+F1e,Mouse action selection,24,r,action,source/F1e.csv,figures/F1.png,native CSV units
+F1f,Individual mice,12,Δr,action,source/F1f.csv,figures/F1.png,native CSV units
+F1g,Comparator choice,6,Δr,action_stats / @matched-actions,source/F1g.csv,figures/F1.png,native CSV units
+F1h,Evidence accumulation,6,r,@lip-controls,source/F1h.csv,figures/F1.png,native CSV units
+F1i,Memory maintenance,1,pp,delay,source/F1i.csv,figures/F1.png,native CSV units
+F1j,Rule updating,1,Δr,rule,source/F1j.csv,figures/F1.png,native CSV units
+F2a,Within-mouse design,6,order,design,source/F2a.csv,figures/F2.png,native CSV units
+F2b,Firing rates,4,Hz,#F1,source/F2b.csv,figures/F2.png,native CSV units
+F2c,Anaesthetic effect,3,Hz,@rate-effects,source/F2c.csv,figures/F2.png,native CSV units
+F2d,Recovery,3,Hz,#F2,source/F2d.csv,figures/F2.png,native CSV units
+F2e,Recovery contrasts,3,Hz,@rate-effects,source/F2e.csv,figures/F2.png,native CSV units
+F2f,Stimulus decoding,3,pp,@rate-control,source/F2f.csv,figures/F2.png,native CSV units
+F2g,Sleep,2,pp,MSSV-full_effects / HMC_effects,source/F2g.csv,figures/F2.png,native CSV units
+F2h,Human responsiveness,2,Log loss,state,source/F2h.csv,figures/F2.png,native CSV units
+F2i,Mouse propagation,1,Scaled MSE,@propagation,source/F2i.csv,figures/F2.png,native CSV units
+F2j,Disruption classifier,4,simulations,confusion,source/F2j.csv,figures/F2.png,native CSV units
+F3a,Cross-architecture design,6,order,design,source/F3a.csv,figures/F3.png,native CSV units
+F3b,Reference networks,5,Δρ,reference,source/F3b.csv,figures/F3.png,native CSV units
+F3c,TCN performance,150,%,@tcn-seeds,source/F3c.csv,figures/F3.png,native CSV units
+F3d,TCN task geometry,150,ρ,@tcn-seeds,source/F3d.csv,figures/F3.png,native CSV units
+F3e,Reference similarity,100,ρ,@tcn-seeds,source/F3e.csv,figures/F3.png,native CSV units
+F3f,Final reference advantage,5,Δρ,#F21,source/F3f.csv,figures/F3.png,native CSV units
+F3g,Change from initial,5,Δρ,#F21,source/F3g.csv,figures/F3.png,native CSV units
+F3h,Mean trajectory,15,ρ,@tcn-seeds,source/F3h.csv,figures/F3.png,native CSV units
+F3i,Performance and similarity,50,ρ,@tcn-seeds,source/F3i.csv,figures/F3.png,native CSV units
+F3j,Language adaptation,2,pp,language,source/F3j.csv,figures/F3.png,native CSV units
+F4a,Intervention and readout design,6,order,design,source/F4a.csv,figures/F4.png,native CSV units
+F4b,GRU memory,60,%,rescue,source/F4b.csv,figures/F4.png,native CSV units
+F4c,Local memory,80,%,rescue,source/F4c.csv,figures/F4.png,native CSV units
+F4d,Choice in module B,80,%,rescue,source/F4d.csv,figures/F4.png,native CSV units
+F4e,Communication cut,8,pp,@cut-summary,source/F4e.csv,figures/F4.png,native CSV units
+F4f,GRU coordination,4,Δ score,@cut-summary / @effects,source/F4f.csv,figures/F4.png,native CSV units
+F4g,Memory rescue,80,%,rescue,source/F4g.csv,figures/F4.png,native CSV units
+F4h,Readout contrasts,4,pp,@rescue-effects,source/F4h.csv,figures/F4.png,native CSV units
+F4i,Linear readout gain,8,pp,@rescue-effects,source/F4i.csv,figures/F4.png,native CSV units
+F4j,Biological prediction,6,pp,gao,source/F4j.csv,figures/F4.png,native CSV units
+S1a,Spectral reliability,46,Repeatability,worm / worm_stats,source/S1a.csv,figures/S1.png,native CSV units
+S1b,Visual gain · F,10,MSE × 1000,visualF,source/S1b.csv,figures/S1.png,native CSV units
+S1c,Visual gain · N,10,MSE × 1000,visualN,source/S1c.csv,figures/S1.png,native CSV units
+S1d,Same operation,12,r,action,source/S1d.csv,figures/S1.png,native CSV units
+S1e,Selected alternative,12,r,action,source/S1e.csv,figures/S1.png,native CSV units
+S1f,Leave one mouse out,12,Δr,action,source/S1f.csv,figures/S1.png,native CSV units
+S1g,Selected alternative,4,Δr,action_stats,source/S1g.csv,figures/S1.png,native CSV units
+S1h,Closest model properties,4,Δr,action_stats,source/S1h.csv,figures/S1.png,native CSV units
+S1i,Rat-selected alternative,2,Δr,@lip-controls,source/S1i.csv,figures/S1.png,native CSV units
+S2a,Baseline firing,3,Hz,@rate-effects,source/S2a.csv,figures/S2.png,native CSV units
+S2b,Poststimulus firing,3,Hz,@rate-effects,source/S2b.csv,figures/S2.png,native CSV units
+S2c,Net firing,3,Hz,@rate-effects,source/S2c.csv,figures/S2.png,native CSV units
+S2d,Rate-matched propagation,2,Scaled MSE,@rate-control / rate_support,source/S2d.csv,figures/S2.png,native CSV units
+S2e,Primate dimension,2,Δ dimension,primate,source/S2e.csv,figures/S2.png,native CSV units
+S2f,Adjusted firing,3,Hz,#F4,source/S2f.csv,figures/S2.png,native CSV units
+S3a,Accumulation,30,ρ,@tcn-seeds,source/S3a.csv,figures/S3.png,native CSV units
+S3b,Updating,30,ρ,@tcn-seeds,source/S3b.csv,figures/S3.png,native CSV units
+S3c,Maintenance,30,ρ,@tcn-seeds,source/S3c.csv,figures/S3.png,native CSV units
+S3d,Discrimination,30,ρ,@tcn-seeds,source/S3d.csv,figures/S3.png,native CSV units
+S3e,Action selection,30,ρ,@tcn-seeds,source/S3e.csv,figures/S3.png,native CSV units
+S3f,Final minus early,50,Δρ,@tcn-seeds,source/S3f.csv,figures/S3.png,native CSV units
+S4a,Behaviour,4,pp,@cut-summary,source/S4a.csv,figures/S4.png,native CSV units
+S4b,Content in A,4,pp,@cut-summary,source/S4b.csv,figures/S4.png,native CSV units
+S4c,Content in B,4,pp,@cut-summary,source/S4c.csv,figures/S4.png,native CSV units
+S4d,Choice in B · refitted,4,pp,@cut-summary,source/S4d.csv,figures/S4.png,native CSV units
+S4e,Choice in B · fixed,4,pp,readout,source/S4e.csv,figures/S4.png,native CSV units
+S4f,Content in B · fixed,4,pp,readout,source/S4f.csv,figures/S4.png,native CSV units
+S4g,Local geometry,8,Δr,@cut-summary,source/S4g.csv,figures/S4.png,native CSV units
+S4h,Coordination,8,Δ score,@cut-summary / @effects,source/S4h.csv,figures/S4.png,native CSV units
+S5a,Gain on 32 probes,8,pp,@rescue-effects,source/S5a.csv,figures/S5.png,native CSV units
+S5b,Gain on 512 probes,8,pp,@rescue-effects,source/S5b.csv,figures/S5.png,native CSV units
+S5c,Alignment over sham,8,pp,@rescue-effects,source/S5c.csv,figures/S5.png,native CSV units
+S5d,Alignment selectivity,8,pp,@rescue-effects,source/S5d.csv,figures/S5.png,native CSV units
+S6a,Behaviour,3,pp,@operating-effects,source/S6a.csv,figures/S6.png,native CSV units
+S6b,Readability,3,pp,@operating-effects,source/S6b.csv,figures/S6.png,native CSV units
+S6c,Coordination,3,Δ score,@operating-effects,source/S6c.csv,figures/S6.png,×1000
+S6d,Generic shift vs model,6,pp,gao,source/S6d.csv,figures/S6.png,native CSV units
+S6e,Mismatched vs model,6,pp,gao,source/S6e.csv,figures/S6.png,native CSV units
+S6f,Zero change vs model,6,pp,gao,source/S6f.csv,figures/S6.png,native CSV units
+S7a,Rule updating,1,Δr,data/unit_sampling/updating.csv,source/S7a.csv,../paper_figures/Supplement/S7.png,native CSV units
+S7b,Discrimination,8,Δr,data/unit_sampling/discrimination.csv,source/S7b.csv,../paper_figures/Supplement/S7.png,native CSV units
+S7c,Propagation,1,Scaled MSE,data/unit_sampling/propagation.csv,source/S7c.csv,../paper_figures/Supplement/S7.png,native CSV units
+S7d,Propagation by mouse,8,Scaled MSE,data/unit_sampling/propagation.csv,source/S7d.csv,../paper_figures/Supplement/S7.png,native CSV units

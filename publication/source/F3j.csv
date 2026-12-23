@@ -1,0 +1,3 @@
+label,group,subject,kind,value,unit,source,lo,hi,n,p,holm
+0.5B,,,estimate,2.777777777777778,pp,language,1.5625,3.6458333333333335,3,0.25,0.5
+3B,,,estimate,7.291666666666667,pp,language,-8.333333333333334,23.958333333333332,3,0.75,0.75

@@ -1,0 +1,10 @@
+scenario,to_code_rotation,to_common_input,to_covariance_matched_information_loss,to_exchange_disruption,to_local_information_deletion,to_mixed,to_null,to_occupancy_change,to_pure_suppression
+code_rotation,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+common_input,0.0,0.998,0.0,0.0,0.0,0.0,0.002,0.0,0.0
+covariance_matched_information_loss,0.0,0.0,0.514,0.434,0.026,0.026,0.0,0.0,0.0
+exchange_disruption,0.0,0.0,0.446,0.438,0.058,0.058,0.0,0.0,0.0
+local_information_deletion,0.0,0.0,0.016,0.036,0.512,0.436,0.0,0.0,0.0
+mixed,0.0,0.0,0.018,0.044,0.57,0.368,0.0,0.0,0.0
+null,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+occupancy_change,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+pure_suppression,0.0,0.0,0.0,0.0,0.002,0.002,0.0,0.0,0.996

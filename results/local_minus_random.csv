@@ -1,0 +1,13 @@
+model,task,metric,change,n
+modular_gru,accumulation,coordination,-0.009465352906299703,20
+modular_gru,accumulation,readable,-0.024357943419049233,20
+modular_gru,accumulation,task_accuracy,-0.487890625,20
+modular_gru,maintenance,coordination,-0.0121375765921776,20
+modular_gru,maintenance,readable,-0.01558856535833369,20
+modular_gru,maintenance,task_accuracy,-0.36904296875,20
+modular_rnn,accumulation,coordination,0.003393698623591185,20
+modular_rnn,accumulation,readable,-0.2663447915978362,20
+modular_rnn,accumulation,task_accuracy,-0.4763671875,20
+modular_rnn,maintenance,coordination,-0.0005329972236779552,20
+modular_rnn,maintenance,readable,-0.18296148928859052,20
+modular_rnn,maintenance,task_accuracy,-0.1271484375,20

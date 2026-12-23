@@ -1,0 +1,33 @@
+NMAS | Source Data
+Neural Manifolds Across Species
+https://github.com/HZNU-DoC-Lab/neural-manifolds-across-species-companion
+
+One UTF-8 CSV per main figure (1–4), supplementary figure (1–7) and supplementary table (1–4). Open as comma-delimited text. Preserve numeric precision, identifier strings, inequality signs and missing cells when importing.
+
+Figure files
+Filter on panel (F for main, S for supplementary). The source_row field gives the row within the originating CSV, counting the first data row as 1. The label, group and subject fields distinguish conditions, series and plotting units. The kind column separates estimates, observations, design elements and additional inputs. Values in the four schematic panels encode ordering only. Figure 4a depicts bidirectional interruption. Subject identifiers may be local to a panel or analysis. Never use matching row numbers alone to link subjects across datasets.
+
+Value is the plotted number in the indicated unit. pp denotes percentage points. MSE × 1000 denotes the displayed scale. lo and hi are marginal 95% bounds where supplied. p and holm are unadjusted and Holm-adjusted probabilities within the analysis family. original_holm identifies the original family in the sensitivity comparison. A blank cell denotes a field that is unavailable or inapplicable. A blank is never a measured zero. No inference should be made from the number of rows. Multiple rows can describe the same animal, participant or seed.
+
+Figure 1 and Supplementary Figure 1
+The two macaque analyses use the same ten people. S1b and S1c contain anonymous plotting positions and error reductions. The public tables contain no identity key.
+
+Figure 2 and Supplementary Figure 2
+Rows with kind = mouse_input give additional within-animal rates in Hz for the relevant panels. Use awake, iso and recovery. The labels pre, post and net denote baseline, post-stimulus and baseline-subtracted rates. There are 17 paired and 9 three-state mice. These samples overlap. F1- and F2- codes in subject refer to different source tables. The S2a–c input rows are reused across figure files where relevant. S2e uses a single anaesthetised segment compared with two awake references from the same macaque. For S2f, full_* fields give the unrounded adjusted coefficients and statistics alongside the plotted values.
+
+Figures 3–4 and Supplementary Figures 3–6
+A training seed is the paired unit within each model and operation. F3 and S3 distinguish initial, early and final checkpoints. Keep original and additional probe banks separate. The source field is a provenance label. See publication/tables/Source_keys.csv in the companion for the underlying analysis filenames.
+
+Supplementary tables
+1. Sections A and B follow the 18 comparison IDs, C lists species, and D and E give the released cohort counts and scope. Demographic annotations are in the manuscript supplement. Columns with different scope are left blank.
+2. TCN summaries by operation and metric. Accuracy is a proportion. Correlation metrics retain their original scale.
+3. Readout contrasts in percentage points. Method 1 denotes orthogonal alignment and 2 denotes the linear readout. The primary bank contains 32 probes and the check bank 512. Unavailable comparisons remain in their original families.
+4. Within-module representational similarity to the intact reference.
+
+Scope
+These files provide plotted values, numerical summaries and the specified additional inputs. Some analyses have aggregate estimates only. They do not contain raw recordings, individual demographic records, model weights or protected trials. Original data sources and reuse conditions are listed in docs/data-availability.md. Software licensing does not extend automatically to third-party data.
+
+Supplementary Figure 7
+a and b report differences in correlation. Positive values favour the same task. In b, vs_mean compares all units with the average alternative. Other estimates compare with the best alternative. In c and d, positive differences favour adding coordination. Original and full are the original and all-eligible estimates. Median, draw_lo and draw_hi summarise 1,000 draws of 12 units per region per mouse. Positive and negative count draws. Animal_lo and animal_hi are separate 95% bootstrap limits across mice. MNG and MNGC are scaled prediction losses without and with coordination. M1–M8 are display labels for this analysis only. The three per-draw CSV files are in data/unit_sampling in the companion code archive.
+
+Supplementary Fig. 2e uses two awake references and one propofol segment from one macaque. The same 32 of 128 channels were retrieved by filename order for both sessions. Sensitivity to other channels was not assessed. See docs/george.md in the companion and the separate CC0 ZIP in the GitHub release.
