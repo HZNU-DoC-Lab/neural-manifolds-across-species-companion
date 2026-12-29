@@ -1,0 +1,10 @@
+Species,Record(s),Measurement,Boundary
+Nematode,45 wild-type records,Calcium,Within-record spectral reliability
+Fruit fly,81 regional records,Regional imaging,V11 identity linkage incomplete
+Zebrafish,One animal,Fluorescence,Single-animal profile
+Mouse,12 action and 17 stimulation mice,Spikes and EEG,Endpoint-specific cohorts
+Rat,B068,Spikes,Selects comparator only here
+Zebra finch,50 sessions,Spikes,405 of 423 units aligned
+Marmoset,Seven candidates,BOLD,No validated spatial endpoint here
+Macaque,F and N / H and Jones,Spikes and multiunit responses,Animal-specific comparisons
+Human,10 visual / 11 phase / 142 sleep,EEG and fMRI,Records and people differ

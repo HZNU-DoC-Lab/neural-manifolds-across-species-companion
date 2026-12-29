@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source
+Five operations,0,,design,0,order,design
+10 TCN seeds each,0,,design,1,order,design
+Three checkpoints,0,,design,2,order,design
+Initial reference,1,,design,0,order,design
+Final TCN,1,,design,1,order,design
+Trained reference,1,,design,2,order,design

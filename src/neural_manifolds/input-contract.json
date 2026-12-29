@@ -1,0 +1,496 @@
+{
+  "01": {
+    "worm.csv": {
+      "sha256": "50bdd2b0c2eb4615933e48c1d00b870d7c224db56d3cd4e458291feec8feeb4a",
+      "columns": [
+        "individual",
+        "genotype",
+        "PR",
+        "spectral_repeatability"
+      ],
+      "rows": 45
+    }
+  },
+  "02": {
+    "visual.csv": {
+      "sha256": "4dfb03e16e4d8e8b35d2ee0614f74a69b03292b4dc5ad195c294f81e7e60d684",
+      "columns": [
+        "individual",
+        "monkey",
+        "n_images",
+        "base",
+        "plus",
+        "mismatch",
+        "rho"
+      ],
+      "rows": 20
+    }
+  },
+  "03": {
+    "disc_banks.csv": {
+      "sha256": "5ec1e62257e9b438f39170338e7dab431d7b12a8f2ef46ffa8ab6010314b6abd",
+      "columns": [
+        "family",
+        "seed",
+        "anchor",
+        "operation",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 295
+    },
+    "disc_observed.csv": {
+      "sha256": "2eac424c81e8328dd4ef7605226567124501df2ee61faaec53253cdc88658351",
+      "columns": [
+        "area",
+        "transform",
+        "pair",
+        "stimulus",
+        "observed"
+      ],
+      "rows": 72
+    },
+    "disc_draws.csv": {
+      "sha256": "36fa04b0cb5c0d05d6f209238a14745204861d0402d11056fcea4a5d70318ad8",
+      "columns": [
+        "area",
+        "transform",
+        "replicate",
+        "pair",
+        "defined",
+        "value"
+      ],
+      "rows": 36000
+    }
+  },
+  "04": {
+    "animal_rdms.csv": {
+      "sha256": "a6bfbf6550915bb44be021fb945c15cb12d75e1a8d36df4aa678dcc097014f5a",
+      "columns": [
+        "operation",
+        "individual",
+        "session",
+        "area",
+        "split_rho",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 51
+    },
+    "action_rdms.csv": {
+      "sha256": "180344caaf6b8b3580193a6cd63743924778a5dcd9b92ea47cbeae30735b08c7",
+      "columns": [
+        "operation",
+        "anchor",
+        "training",
+        "index",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 295
+    }
+  },
+  "05": {
+    "animal_rdms.csv": {
+      "sha256": "a6bfbf6550915bb44be021fb945c15cb12d75e1a8d36df4aa678dcc097014f5a",
+      "columns": [
+        "operation",
+        "individual",
+        "session",
+        "area",
+        "split_rho",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 51
+    },
+    "rat_rdms.csv": {
+      "sha256": "451f1c51c5dca74420c7ddb6a9b6db7cba31d17419012580cf689dc8c914d100",
+      "columns": [
+        "anchor",
+        "training",
+        "index",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 95
+    }
+  },
+  "06": {
+    "maintenance.csv": {
+      "sha256": "674dd384425aff0a8c20b38b8cc8274b72c44dd71ffc9ceb22b4d950ebe7a159",
+      "columns": [
+        "individual",
+        "sample",
+        "delay",
+        "fixed",
+        "later_use"
+      ],
+      "rows": 137
+    }
+  },
+  "07": {
+    "update_rdms.csv": {
+      "sha256": "da2d66cbdaf963446a4c200fb47c6fe951cd4a9b9105faca7ffa81724e51c02c",
+      "columns": [
+        "family",
+        "seed",
+        "operation",
+        "model",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 295
+    },
+    "update_mouse.csv": {
+      "sha256": "0f145d97d9b393f7f14225faee6df9707e70713342099ddae6fe20840319ef82",
+      "columns": [
+        "animal",
+        "area",
+        "pair",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "rows": 18
+    }
+  },
+  "08": {
+    "human.csv": {
+      "sha256": "82673605a6251240d76d8d6f6e1664f22e1aa0e4a2c84486f0ef211ed9c34311",
+      "columns": [
+        "individual",
+        "target",
+        "dose_control",
+        "MN",
+        "MNG",
+        "MNC",
+        "MNGC"
+      ],
+      "rows": 92
+    }
+  },
+  "09": {
+    "held.csv": {
+      "sha256": "993654eaef0f8230a9740f3dffe891b7e4f1a321a86bcf386980bc15d563c02c",
+      "columns": [
+        "individual",
+        "panel",
+        "state",
+        "current",
+        "features",
+        "outcomes",
+        "pre",
+        "variability",
+        "local",
+        "ld",
+        "pr",
+        "info",
+        "native",
+        "local_mse",
+        "swap",
+        "shift",
+        "reverse",
+        "common"
+      ],
+      "rows": 111
+    }
+  },
+  "10": {
+    "MSSV.csv": {
+      "sha256": "4e9742336c3acec3508f17536c2a8fdb9c0ab2179d58c6cd59a787985a8122c8",
+      "columns": [
+        "individual",
+        "pairs",
+        "before_raw_pr",
+        "matched_raw_pr",
+        "shift_raw_pr",
+        "before_corr_pr",
+        "matched_corr_pr",
+        "shift_corr_pr",
+        "before_correlation",
+        "matched_correlation",
+        "shift_correlation",
+        "before_slow_fraction",
+        "matched_slow_fraction",
+        "shift_slow_fraction",
+        "before_log_emg",
+        "matched_log_emg",
+        "shift_log_emg"
+      ],
+      "rows": 105
+    }
+  },
+  "11": {
+    "HMC.csv": {
+      "sha256": "58dc90db9f1bc3406b3ea3c4c8225c06aab62398cf5ac85f882733e77b90ba5b",
+      "columns": [
+        "individual",
+        "pairs",
+        "before_raw_pr",
+        "matched_raw_pr",
+        "shift_raw_pr",
+        "before_corr_pr",
+        "matched_corr_pr",
+        "shift_corr_pr",
+        "before_correlation",
+        "matched_correlation",
+        "shift_correlation",
+        "before_slow_fraction",
+        "matched_slow_fraction",
+        "shift_slow_fraction",
+        "before_log_emg",
+        "matched_log_emg",
+        "shift_log_emg"
+      ],
+      "rows": 142
+    }
+  },
+  "12": {
+    "recovery.csv": {
+      "sha256": "7c10fd375a51e113a26cddd13e09cbbc92b28e99052b5b3e158feecf682066f8",
+      "columns": [
+        "animal",
+        "session",
+        "target",
+        "depth",
+        "current",
+        "area",
+        "local",
+        "units",
+        "awake_n",
+        "awake",
+        "awake_baseline",
+        "awake_silent",
+        "isoflurane_n",
+        "isoflurane",
+        "isoflurane_baseline",
+        "isoflurane_silent",
+        "recovery_n",
+        "recovery",
+        "recovery_baseline",
+        "recovery_silent",
+        "isoflurane-awake",
+        "recovery-isoflurane",
+        "recovery-awake",
+        "three"
+      ],
+      "rows": 849
+    }
+  },
+  "14": {
+    "trained.csv": {
+      "sha256": "0d9407e1fb2a2f724ea7ad54c596ef897cfc3bd725dce03bdad081fcc85a77a0",
+      "columns": [
+        "operation",
+        "individual",
+        "family",
+        "phase",
+        "rho_final",
+        "rho_untrained",
+        "net_final",
+        "net_untrained",
+        "across_final",
+        "across_untrained",
+        "choice_final",
+        "choice_untrained",
+        "accuracy_final",
+        "accuracy_untrained"
+      ],
+      "rows": 598
+    }
+  },
+  "16": {
+    "language.csv": {
+      "sha256": "e570d2a6eac11184ee54d8c625e1c0ae5985949ab511847d4ce637fe3d431053",
+      "columns": [
+        "index",
+        "family",
+        "adapter_seed",
+        "operation",
+        "choices",
+        "frozen_accuracy",
+        "adapted_accuracy",
+        "frozen_waits",
+        "adapted_distinct_answers",
+        "unit",
+        "role"
+      ],
+      "rows": 30
+    }
+  },
+  "17": {
+    "base.csv": {
+      "sha256": "8f86649d643d798aeb32ffb47ed68aef4a0836619e90f56b58f99db44a11b806",
+      "columns": [
+        "family",
+        "task",
+        "seed",
+        "content_A",
+        "content_B",
+        "coordination",
+        "task_use"
+      ],
+      "rows": 80
+    },
+    "early.csv": {
+      "sha256": "63d6c147688e63f4d8e9eeb4e6497b609e10c499bcf5acac0171268da4a53c9b",
+      "columns": [
+        "family",
+        "task",
+        "seed",
+        "intervention",
+        "content_A",
+        "content_B",
+        "coordination",
+        "task_use"
+      ],
+      "rows": 160
+    }
+  },
+  "17b": {
+    "later.csv": {
+      "sha256": "25f76f80743fefc008c6940b2f508e056a7ddfcdd47c6ffc6b521301134d5f42",
+      "columns": [
+        "family",
+        "task",
+        "seed",
+        "arm",
+        "refit_A",
+        "refit_B",
+        "coordination",
+        "task_accuracy",
+        "sdref_content_A",
+        "sdref_content_B",
+        "sdref_coordination",
+        "sdref_task_use"
+      ],
+      "rows": 240
+    }
+  },
+  "18": {
+    "bio.csv": {
+      "sha256": "8575e1d336bbf5bd48cf51aac9ab7073e21f1f249ce1eb8da003493d4ac26931",
+      "columns": [
+        "individual",
+        "area",
+        "site",
+        "code",
+        "off",
+        "on",
+        "normal",
+        "fixed",
+        "adapted",
+        "shuffle",
+        "error",
+        "return_gain",
+        "remaining_gap"
+      ],
+      "rows": 96
+    },
+    "ai.json": {
+      "sha256": "29b6f733ab98e8a139d88e5246ed7cd24777bd3ab2542b5e0bde2443b6d478f9",
+      "columns": null,
+      "rows": null
+    }
+  },
+  "19": {
+    "draws.csv": {
+      "sha256": "d7c847e751bdd050319a9feadf1f76986ad31073d63d1b226bdfeaeba76dac33",
+      "columns": [
+        "individual",
+        "panel",
+        "target",
+        "depth",
+        "session",
+        "state",
+        "rep",
+        "pre",
+        "post",
+        "net",
+        "fixed",
+        "refit",
+        "pr",
+        "distance"
+      ],
+      "rows": 1028
+    },
+    "pulse.csv": {
+      "sha256": "5df18b84e75ded4737c7f1575a6e980fb8fe114d3ccc92dae9e54b859b689199",
+      "columns": [
+        "individual",
+        "panel",
+        "state",
+        "current",
+        "features",
+        "outcomes",
+        "pre",
+        "variability",
+        "local",
+        "ld",
+        "pr",
+        "info",
+        "native",
+        "local_mse",
+        "swap",
+        "shift",
+        "reverse",
+        "common",
+        "rep",
+        "target",
+        "depth",
+        "session"
+      ],
+      "rows": 1551
+    },
+    "losses.csv": {
+      "sha256": "a98f1fc93df81f8cefe1a5915c934f2f96e5ae4fa38b4e14114f3d9f16a542b2",
+      "columns": [
+        "individual_id",
+        "MN",
+        "MNG",
+        "MNC",
+        "MNGC",
+        "rep",
+        "panel",
+        "contrast",
+        "control"
+      ],
+      "rows": 1920
+    }
+  },
+  "19b": {
+    "sim.json": {
+      "sha256": "bf4d0c7df3d658f7eb92767fb041c8d7d9a9688d9dbd2ec7dd43898070a9e4d7",
+      "columns": null,
+      "rows": null
+    }
+  }
+}

@@ -1,0 +1,2 @@
+label,mice,original_units,eligible_units,original,full,median,draw_lo,draw_hi,positive,negative,draws,animal_lo,animal_hi,p_unadjusted,holm_six
+Updating,3,72,539,-0.6617060875394758,-0.7312691952852176,-0.5867783523322703,-0.72801233286031,-0.43265245386928225,0,1000,1000,-0.8164414098977112,-0.6827691094524103,0.25,1.0

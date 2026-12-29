@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source
+178 images,0,,design,0,order,design
+Macaque IT + pixels,0,,design,1,order,design
+Human EEG,0,,design,2,order,design
+Rule × stimulus,1,,design,0,order,design
+Same vs other task,1,,design,1,order,design
+Neural distances,1,,design,2,order,design

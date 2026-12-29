@@ -1,0 +1,67 @@
+{
+  "outputs": {
+    "figures": [
+      "outputs/manuscript/**/*.png"
+    ],
+    "statistics": [
+      "outputs/upstream/01.csv",
+      "outputs/upstream/02.csv",
+      "outputs/upstream/03.csv",
+      "outputs/upstream/04.csv",
+      "outputs/upstream/05.csv",
+      "outputs/upstream/06.csv",
+      "outputs/upstream/07.csv",
+      "outputs/upstream/08.csv",
+      "outputs/upstream/09.csv",
+      "outputs/upstream/10.csv",
+      "outputs/upstream/11.csv",
+      "outputs/upstream/12.csv",
+      "outputs/upstream/14.csv",
+      "outputs/upstream/16.csv",
+      "outputs/upstream/17.csv",
+      "outputs/upstream/17b.csv",
+      "outputs/upstream/18.csv",
+      "outputs/upstream/19.csv",
+      "outputs/upstream/19b.csv"
+    ]
+  },
+  "verify": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "--tables-only"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "--tables-only"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "neural_manifolds.upstream",
+        "data/upstream",
+        "outputs/upstream"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "paper_figures/render.py"
+      ]
+    }
+  ]
+}

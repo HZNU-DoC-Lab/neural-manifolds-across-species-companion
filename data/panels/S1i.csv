@@ -1,0 +1,3 @@
+label,group,subject,kind,value,unit,source,n,same,rat_pick
+H,,,estimate,0.2515714600546587,Δr,@lip-controls,1,0.4018470513761418,0.1502755913214831
+Jones,,,estimate,-0.0952961956622942,Δr,@lip-controls,1,0.3012975467970203,0.3965937424593146

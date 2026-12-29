@@ -1,0 +1,4 @@
+label,group,subject,kind,value,unit,source,lo,hi,n,p,holm
+Cut − Local,,,estimate,0.8948396138765136,pp,@operating-effects,-0.49603174603174427,2.289261924633484,4,0.5,1.0
+Cut − Rnd,,,estimate,0.15058656146479388,pp,@operating-effects,-0.7936507936507881,1.1458120088814612,4,0.75,1.0
+Local − Rnd,,,estimate,-0.7442530524117197,pp,@operating-effects,-1.0916807079980495,-0.3958450969320487,4,0.125,1.0

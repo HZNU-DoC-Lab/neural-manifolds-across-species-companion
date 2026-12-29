@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source
+Module A,0,,design,0,order,design
+Bidirectional cut,0,,design,1,order,design
+Module B,0,,design,2,order,design
+Original head,1,,design,0,order,design
+Orthogonal alignment,1,,design,1,order,design
+Linear readout,1,,design,2,order,design

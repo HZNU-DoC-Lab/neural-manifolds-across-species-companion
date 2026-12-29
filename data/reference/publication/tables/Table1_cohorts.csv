@@ -1,0 +1,20 @@
+endpoint,source,unit,included,analysis_scope
+Spectral reliability,DANDI 001075,record,45,Wild-type calcium recordings
+Visual transfer,TVSD,macaque,2,F and N separately on 178 common images
+Visual transfer,THINGS-EEG2,participant,10,Four sessions each and identical people for both macaques
+Discrimination,IBL and DANDI 000409,mouse,1,Four conditions in CSH025. Six original regions and eight with the second probe in S7b
+Action,Zenodo 11176244 and DANDI 000232,mouse,12,49 recordings and four rule by stimulus cells
+Accumulation comparator,DePasquale 2024,rat,1,B068 selects the alternative only
+Accumulation evaluation,Zenodo 6555461 and 13207505,macaque,2,H and Jones separately in the last fifth of trials
+Maintenance,DANDI 000009,mouse,24,137 sessions with unstimulated trials and within-side temporal split
+Updating,Allen Dynamic Routing,mouse,3,MOs and ACAd combined by animal. S7a compares the original 72 with 539 eligible units
+Firing,DANDI 000458,mouse,17,18 of 24 sessions with matched stimulation conditions
+Recovery,DANDI 000458,mouse,9,Subset with a third observation period
+Adjusted firing,DANDI 000458,mouse,15,233 observations under common support
+Stimulus decoding,DANDI 000458,mouse,10,Three current levels per stimulation site and depth
+Propagation,DANDI 000458,mouse,8,12 simultaneous units per region and disjoint predictor and outcome pulses. S7c-d also uses all 1044 eligible units
+Responsiveness,OpenNeuro ds006623,person,11,41 windows of 300 seconds excluding transitions
+Primate state,NeuroTycho,macaque,1,Two eye conditions in George
+Sleep,OpenNeuro ds006366,mouse ID,55,105 files and 12590 paired 20-second windows
+Sleep,HMC,record,142,3007 paired 60-second windows from 150 matched candidates of 151 source records
+Perturbation,DANDI 000007,mouse,13,50 files and six stimulation codes with overlapping samples

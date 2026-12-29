@@ -1,0 +1,5 @@
+family,task,A,B,C1,C2,E
+modular_gru,accumulation,100.0,59.21875,79.21875,93.75,
+modular_gru,maintenance,85.46875,52.03125,56.40625,70.9375,85.78125
+modular_rnn,accumulation,98.125,74.375,76.40625,84.84375,
+modular_rnn,maintenance,65.15625,55.15625,52.65625,71.875,61.09375

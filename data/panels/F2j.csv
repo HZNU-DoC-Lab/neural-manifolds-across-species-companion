@@ -1,0 +1,5 @@
+label,group,subject,kind,value,unit,source,n
+Cut,,,estimate,219,simulations,confusion,500
+Loss,,,estimate,223,simulations,confusion,500
+Deletion,,,estimate,29,simulations,confusion,500
+Mixed,,,estimate,29,simulations,confusion,500

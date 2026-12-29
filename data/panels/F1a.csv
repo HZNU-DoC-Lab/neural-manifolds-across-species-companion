@@ -1,0 +1,7 @@
+label,group,subject,kind,value,unit,source
+178 images,0,,design,0,order,design
+Macaques F and N + image features,0,,design,1,order,design
+Human EEG (THINGS-EEG2),0,,design,2,order,design
+Mouse and macaque operations,1,,design,0,order,design
+Same vs other task,1,,design,1,order,design
+Prediction correlations,1,,design,2,order,design
